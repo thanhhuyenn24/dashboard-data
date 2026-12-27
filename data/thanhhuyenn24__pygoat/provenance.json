@@ -1,0 +1,33 @@
+{
+ "source": "actions",
+ "repository": "thanhhuyenn24/pygoat",
+ "app_commit": "dc741766851f407cdb1d1c53f69efce777afd7d0",
+ "gate_commit": "0ee4cf793c01bc9a8f97db66a088f73865957eaa",
+ "run_time": "2026-12-27T10:03:07+00:00",
+ "run_id": "52091736649",
+ "run_url": "https://github.com/thanhhuyenn24/pygoat/actions/runs/52091736649",
+ "context": "internet-facing",
+ "decision": "BLOCK",
+ "files": [
+  {
+   "name": "osv.json",
+   "sha256": "8976340459adad8bf9da5b36c0ec0f9856e04f7b9f9324317576602837b2450c"
+  },
+  {
+   "name": "signals.json",
+   "sha256": "7ca1ef9f1d2aa506152b07e65cc3372a94f794082f238a7945a1f8c9880d4e59"
+  },
+  {
+   "name": "layer2-report.json",
+   "sha256": "8baf785850b3838285cc4e19446af09e5b044809742a58c7317a981c0a26f0a1"
+  },
+  {
+   "name": "layer1-masked.json",
+   "sha256": "8ed6d3e626e5e0de74415d67a2bcb31e69bc9d0d8f47e8ca3f05e9fefa9278a7"
+  },
+  {
+   "name": "gate-decision.json",
+   "sha256": "e5b9d877a02e014f79bbd4b6c478b2c220610c2efc231bab3aacd6af0b29ed85"
+  }
+ ]
+}
