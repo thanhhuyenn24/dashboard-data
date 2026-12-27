@@ -127,7 +127,7 @@
    "version": "L4",
    "cve_ids": [],
    "osv_ids": [
-    "generic-api-key"
+    "jwt"
    ],
    "risk_score": 0.9991,
    "file": "introduction/static/js/a7.js",
@@ -141,7 +141,7 @@
    "version": "L4",
    "cve_ids": [],
    "osv_ids": [
-    "jwt"
+    "generic-api-key"
    ],
    "risk_score": 0.9991,
    "file": "introduction/static/js/a7.js",
@@ -3615,7 +3615,7 @@
     "prob": 0.9991,
     "context_found": true,
     "secret_length": 64,
-    "position": 0
+    "position": 1
    },
    "sarif_level": "error"
   },
@@ -3633,7 +3633,7 @@
     "prob": 0.9991,
     "context_found": true,
     "secret_length": 137,
-    "position": 1
+    "position": 0
    },
    "sarif_level": "error"
   },
@@ -9095,22 +9095,22 @@
  ],
  "run": {
   "repository": "thanhhuyenn24/pygoat",
-  "run_id": "52091736649",
+  "run_id": "52092207454",
   "run_attempt": "1",
   "cache_mode": "warm",
   "fault": "none",
   "times": {
-   "nvd": 106.47,
-   "epss": 0.19,
-   "kev": 0.11,
-   "adapter": 0.09,
-   "osv_scanner": 7.69
+   "nvd": 101.83,
+   "epss": 0.11,
+   "kev": 0.09,
+   "adapter": 0.1,
+   "osv_scanner": 7.94
   },
   "requests": {
    "nvd": 116,
    "epss": 1,
    "kev": 1
   },
-  "job_seconds": 132.0
+  "job_seconds": 133.6
  }
 }
