@@ -1,0 +1,72 @@
+# Central dashboard repository. Copy to .github/workflows/build-dashboard.yml of the data repository.
+# The application workflows (publish step of security-gate.yml) write data/<owner>__<repo>/... into this
+# repository's default branch; each such push rebuilds the page and deploys it to GitHub Pages.
+# Needs: Settings > Pages > Source = "GitHub Actions"; secret GATE_REPO_TOKEN (read access to the
+# gate repository, same as the application workflow).
+# A public Pages site is readable by anyone: see docs/dashboard.md before enabling it.
+name: build-dashboard
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/**"]
+  schedule:
+    - cron: "17 3 * * *"   # daily rebuild, in case a push was missed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dashboard-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out the data
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Check out security gate
+        uses: actions/checkout@v6
+        with:
+          repository: thanhhuyenn24/securitygate-cicd
+          ref: ${{ vars.GATE_REF }}
+          token: ${{ secrets.GATE_REPO_TOKEN }}
+          path: securitygate
+          persist-credentials: false
+          sparse-checkout: gate-decision
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Build the dashboard
+        run: |
+          mkdir -p site
+          python securitygate/gate-decision/dashboard_html.py --inputs data --out site/index.html
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write       # deploy to Pages
+      id-token: write    # Pages checks the deployment origin
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
