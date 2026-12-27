@@ -1,0 +1,33 @@
+{
+ "source": "actions",
+ "repository": "thanhhuyenn24/NodeGoat",
+ "app_commit": "5fb172d2d56300d498813f332139610027bf5742",
+ "gate_commit": "9fcace055ec7b9a17f21fe0e425d8f4882974099",
+ "run_time": "2026-12-27T12:08:46+00:00",
+ "run_id": "52105783060",
+ "run_url": "https://github.com/thanhhuyenn24/NodeGoat/actions/runs/52105783060",
+ "context": "internet-facing",
+ "decision": "BLOCK",
+ "files": [
+  {
+   "name": "osv.json",
+   "sha256": "acb2541040711f71ebdb0500155a6308c536eeced820e8faaba19e1363203b0d"
+  },
+  {
+   "name": "signals.json",
+   "sha256": "cdccfa190e2e46d8f16d93b3dddb58db1815b46f50c280e07df38f40fd3dea8d"
+  },
+  {
+   "name": "layer2-report.json",
+   "sha256": "881e6393316c49cbbb7dbd66f391c80dcbd7f8151eec6857c118dceaadab5a46"
+  },
+  {
+   "name": "layer1-masked.json",
+   "sha256": "3eb4772f2c71df2e660d60be6c448b10f4fb5eb638f36d053aa43e698c2796d3"
+  },
+  {
+   "name": "gate-decision.json",
+   "sha256": "47334e35db6cfb5c54024606dc0ec1b3c5462167524489a2a982e60e65e706c2"
+  }
+ ]
+}
