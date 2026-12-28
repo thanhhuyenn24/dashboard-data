@@ -1,0 +1,3582 @@
+{
+ "decision": "BLOCK",
+ "context": "internet-facing",
+ "counts": {
+  "PASS": 28,
+  "WARN": 37,
+  "BLOCK": 18
+ },
+ "findings": [
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-better-auth-cookie-secure.ts",
+   "version": "L14",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-better-auth-cookie-secure.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-cookie-secure.ts:14"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-better-auth-offline.ts",
+   "version": "L14",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-better-auth-offline.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-offline.ts:14"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-better-auth-two-factor.ts",
+   "version": "L14",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-better-auth-two-factor.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-two-factor.ts:14"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-better-auth-xff-rate-limit.ts",
+   "version": "L15",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-better-auth-xff-rate-limit.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-xff-rate-limit.ts:15"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-initial-admin-env.ts",
+   "version": "L14",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-initial-admin-env.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-initial-admin-env.ts:14"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-initial-admin.ts",
+   "version": "L13",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-initial-admin.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-initial-admin.ts:13"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-monitor-beat.ts",
+   "version": "L35",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/backend-test/test-monitor-beat.ts",
+   "reason": "secret genuine (p=0.9999) at test/backend-test/test-monitor-beat.ts:35"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/e2e/specs/disable-auth.spec.js",
+   "version": "L5",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/e2e/specs/disable-auth.spec.js",
+   "reason": "secret genuine (p=0.9999) at test/e2e/specs/disable-auth.spec.js:5"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/e2e/specs/metrics.spec.js",
+   "version": "L6",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/e2e/specs/metrics.spec.js",
+   "reason": "secret genuine (p=0.9999) at test/e2e/specs/metrics.spec.js:6"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/e2e/specs/two-factor.spec.js",
+   "version": "L6",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/e2e/specs/two-factor.spec.js",
+   "reason": "secret genuine (p=0.9999) at test/e2e/specs/two-factor.spec.js:6"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/manual-test-radius-tls/certs/redis.key",
+   "version": "L1",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/manual-test-radius-tls/certs/redis.key",
+   "reason": "secret genuine (p=0.9999) at test/manual-test-radius-tls/certs/redis.key:1"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/test-dashboard-performance.mts",
+   "version": "L13",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "test/test-dashboard-performance.mts",
+   "reason": "secret genuine (p=0.9999) at test/test-dashboard-performance.mts:13"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-better-auth-offline.ts",
+   "version": "L15",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9998,
+   "file": "test/backend-test/test-better-auth-offline.ts",
+   "reason": "secret genuine (p=0.9998) at test/backend-test/test-better-auth-offline.ts:15"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/test-better-auth.ts",
+   "version": "L50",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9998,
+   "file": "test/backend-test/test-better-auth.ts",
+   "reason": "secret genuine (p=0.9998) at test/backend-test/test-better-auth.ts:50"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/notification-providers/test-serverchan.js",
+   "version": "L22",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9997,
+   "file": "test/backend-test/notification-providers/test-serverchan.js",
+   "reason": "secret genuine (p=0.9997) at test/backend-test/notification-providers/test-serverchan.js:22"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/notification-providers/test-serverchan.js",
+   "version": "L40",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9997,
+   "file": "test/backend-test/notification-providers/test-serverchan.js",
+   "reason": "secret genuine (p=0.9997) at test/backend-test/notification-providers/test-serverchan.js:40"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/notification-providers/test-serverchan.js",
+   "version": "L129",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9997,
+   "file": "test/backend-test/notification-providers/test-serverchan.js",
+   "reason": "secret genuine (p=0.9997) at test/backend-test/notification-providers/test-serverchan.js:129"
+  },
+  {
+   "decision": "BLOCK",
+   "layer": "secret",
+   "class": "genuine",
+   "package": "test/backend-test/notification-providers/test-serverchan.js",
+   "version": "L77",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.994,
+   "file": "test/backend-test/notification-providers/test-serverchan.js",
+   "reason": "secret genuine (p=0.994) at test/backend-test/notification-providers/test-serverchan.js:77"
+  },
+  {
+   "decision": "WARN",
+   "layer": "secret",
+   "class": "placeholder_or_weak",
+   "package": "test/backend-test/notification-providers/test-trigv.js",
+   "version": "L10",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9942,
+   "file": "test/backend-test/notification-providers/test-trigv.js",
+   "reason": "secret placeholder_or_weak (p=0.9942) at test/backend-test/notification-providers/test-trigv.js:10"
+  },
+  {
+   "decision": "WARN",
+   "layer": "secret",
+   "class": "placeholder_or_weak",
+   "package": "test/backend-test/notification-providers/test-serverchan.js",
+   "version": "L64",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.826,
+   "file": "test/backend-test/notification-providers/test-serverchan.js",
+   "reason": "secret placeholder_or_weak (p=0.826) at test/backend-test/notification-providers/test-serverchan.js:64"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "domutils",
+   "version": "3.2.2",
+   "cve_ids": [
+    "CVE-2026-145164"
+   ],
+   "osv_ids": [
+    "GHSA-67qx-9g9r-35qr"
+   ],
+   "risk_score": 0.3825,
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.01498 (percentile 0.75772); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "domutils",
+   "version": "3.2.2",
+   "cve_ids": [
+    "CVE-2026-145165"
+   ],
+   "osv_ids": [
+    "GHSA-42h4-gpjh-8xhf"
+   ],
+   "risk_score": 0.3819,
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.01384 (percentile 0.73832); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "ws",
+   "version": "8.21.3",
+   "cve_ids": [
+    "CVE-2026-140009"
+   ],
+   "osv_ids": [
+    "GHSA-37g9-w4hg-h9qr"
+   ],
+   "risk_score": 0.38,
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.00994 (percentile 0.64484); fix: upgrade to 8.23.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "parse5",
+   "version": "7.3.0",
+   "cve_ids": [
+    "CVE-2026-133245"
+   ],
+   "osv_ids": [
+    "GHSA-wp8c-jm64-5g84"
+   ],
+   "risk_score": 0.3782,
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.00637 (percentile 0.52007); fix: upgrade to 8.1.1; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "mysql2",
+   "version": "3.24.6",
+   "cve_ids": [
+    "CVE-2026-139877"
+   ],
+   "osv_ids": [
+    "GHSA-f763-mv98-7rv9"
+   ],
+   "risk_score": 0.3737,
+   "reason": "CVSS 7.4 (cna, v3.1); EPSS 0.00741 (percentile 0.56373); fix: upgrade to 3.25.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "mongodb",
+   "version": "4.17.2",
+   "cve_ids": [
+    "CVE-2026-126837"
+   ],
+   "osv_ids": [
+    "GHSA-qmhq-mh7j-xr7c"
+   ],
+   "risk_score": 0.3712,
+   "reason": "CVSS 7.4 (cna, v3.1); EPSS 0.00242 (percentile 0.15823); fix: upgrade to 7.8.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "decode-uri-component",
+   "version": "0.2.2",
+   "cve_ids": [
+    "CVE-2026-118664"
+   ],
+   "osv_ids": [
+    "GHSA-qr28-fpjm-wq7f"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.2 for reference only; EPSS 0.00422 (percentile 0.38003); GHSA: HIGH, not used for the decision; fix: upgrade to 0.5.1; scope dev, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "dev",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "decode-uri-component",
+   "version": "0.2.2",
+   "cve_ids": [
+    "CVE-2026-45822"
+   ],
+   "osv_ids": [
+    "GHSA-vcc3-ghjq-m6fr"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.6 for reference only; EPSS 0.00404 (percentile 0.36226); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.5.0; scope dev, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "dev",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "dompurify",
+   "version": "3.4.18",
+   "cve_ids": [
+    "CVE-2026-144292"
+   ],
+   "osv_ids": [
+    "GHSA-hrxw-jjj6-2g2j"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 7.6 for reference only; EPSS 0.01158 (percentile 0.68885); GHSA: HIGH, not used for the decision; fix: upgrade to 3.5.0; scope dev, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "dev",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "glob",
+   "version": "13.0.7",
+   "cve_ids": [
+    "CVE-2026-137196"
+   ],
+   "osv_ids": [
+    "GHSA-qxr8-q827-836c"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.00835 (percentile 0.59515); GHSA: MODERATE, not used for the decision; fix: upgrade to 14.0.6; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "jsonata",
+   "version": "2.2.0",
+   "cve_ids": [
+    "CVE-2026-77414"
+   ],
+   "osv_ids": [
+    "GHSA-2943-5xfg-gq5f"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 9.3 for reference only; EPSS 0.00432 (percentile 0.38784); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2.2.1; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "jsonata",
+   "version": "2.2.0",
+   "cve_ids": [
+    "CVE-2026-77415"
+   ],
+   "osv_ids": [
+    "GHSA-66mm-25pp-rfff"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 9.3 for reference only; EPSS 0.00822 (percentile 0.59149); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2.2.1; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "minimatch",
+   "version": "10.2.6",
+   "cve_ids": [
+    "CVE-2026-118764"
+   ],
+   "osv_ids": [
+    "GHSA-g3hv-75wg-m249"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.9 for reference only; EPSS 0.00409 (percentile 0.36699); GHSA: MODERATE, not used for the decision; fix: upgrade to 11.0.1; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140252"
+   ],
+   "osv_ids": [
+    "GHSA-25mm-r35j-6hgm"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00659 (percentile 0.53051); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140118"
+   ],
+   "osv_ids": [
+    "GHSA-343g-5v7x-x325"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00826 (percentile 0.59259); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140250"
+   ],
+   "osv_ids": [
+    "GHSA-3wwj-8j6r-q339"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140249"
+   ],
+   "osv_ids": [
+    "GHSA-4pf9-5fpx-xmr6"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.6244); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140119"
+   ],
+   "osv_ids": [
+    "GHSA-5qxq-cgm8-6j7r"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00826 (percentile 0.59259); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140248"
+   ],
+   "osv_ids": [
+    "GHSA-6wwr-g865-f46r"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140241"
+   ],
+   "osv_ids": [
+    "GHSA-72fp-85cc-g945"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00826 (percentile 0.5926); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140240"
+   ],
+   "osv_ids": [
+    "GHSA-7c32-79xj-j3jp"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00854 (percentile 0.6015); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.2; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140229"
+   ],
+   "osv_ids": [
+    "GHSA-9239-v992-p74f"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00854 (percentile 0.6015); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140251"
+   ],
+   "osv_ids": [
+    "GHSA-98v3-7xjr-fg83"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00579 (percentile 0.48954); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140231"
+   ],
+   "osv_ids": [
+    "GHSA-9hmx-4f52-v64x"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00691 (percentile 0.54476); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140239"
+   ],
+   "osv_ids": [
+    "GHSA-ffhw-4r4q-5cwv"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00438 (percentile 0.39398); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140247"
+   ],
+   "osv_ids": [
+    "GHSA-gvrf-jx37-rjv5"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140246"
+   ],
+   "osv_ids": [
+    "GHSA-hqgx-p3r3-2cfg"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.6244); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140245"
+   ],
+   "osv_ids": [
+    "GHSA-jmj2-9c5q-vw73"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00986 (percentile 0.64248); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140244"
+   ],
+   "osv_ids": [
+    "GHSA-mhqm-9wj8-w7r4"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140238"
+   ],
+   "osv_ids": [
+    "GHSA-mpg7-vg3p-wc3m"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.01159 (percentile 0.68885); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140237"
+   ],
+   "osv_ids": [
+    "GHSA-p96f-8xj2-g85p"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.9 for reference only; EPSS 0.00332 (percentile 0.27761); GHSA: MODERATE, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140236"
+   ],
+   "osv_ids": [
+    "GHSA-qv2w-fc3h-pm27"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00734 (percentile 0.56109); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140235"
+   ],
+   "osv_ids": [
+    "GHSA-rgjp-p5j7-w36x"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00826 (percentile 0.59261); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140234"
+   ],
+   "osv_ids": [
+    "GHSA-wpwg-r92p-fjjh"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00691 (percentile 0.54476); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "unknown",
+   "package": "tar",
+   "version": "7.5.24",
+   "cve_ids": [
+    "CVE-2026-140230"
+   ],
+   "osv_ids": [
+    "GHSA-xm6h-2993-3ch9"
+   ],
+   "risk_score": null,
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00877 (percentile 0.60861); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/bg-BG.json",
+   "version": "L1734",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/bg-BG.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/bg-BG.json:1734"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/ca.json",
+   "version": "L1661",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/ca.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/ca.json:1661"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/en.json",
+   "version": "L1413",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/en.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/en.json:1413"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/en_GB.json",
+   "version": "L1618",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/en_GB.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/en_GB.json:1618"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/gl.json",
+   "version": "L1401",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/gl.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/gl.json:1401"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/hr-HR.json",
+   "version": "L1715",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/hr-HR.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/hr-HR.json:1715"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/pt-BR.json",
+   "version": "L1711",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/pt-BR.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/pt-BR.json:1711"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/sk.json",
+   "version": "L1702",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/sk.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/sk.json:1702"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/sv-SE.json",
+   "version": "L1696",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/sv-SE.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/sv-SE.json:1696"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/uk-UA.json",
+   "version": "L1695",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/uk-UA.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/uk-UA.json:1695"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "src/lang/zh-CN.json",
+   "version": "L1751",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9999,
+   "file": "src/lang/zh-CN.json",
+   "reason": "secret no_leak (p=0.9999) at src/lang/zh-CN.json:1751"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "test/backend-test/monitors/test-sftp.js",
+   "version": "L294",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9998,
+   "file": "test/backend-test/monitors/test-sftp.js",
+   "reason": "secret no_leak (p=0.9998) at test/backend-test/monitors/test-sftp.js:294"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "test/backend-test/notification-providers/test-serverchan.js",
+   "version": "L52",
+   "cve_ids": [],
+   "osv_ids": [
+    "generic-api-key"
+   ],
+   "risk_score": 0.9993,
+   "file": "test/backend-test/notification-providers/test-serverchan.js",
+   "reason": "secret no_leak (p=0.9993) at test/backend-test/notification-providers/test-serverchan.js:52"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "semver",
+   "version": "7.5.4",
+   "cve_ids": [
+    "CVE-2026-137201"
+   ],
+   "osv_ids": [
+    "GHSA-rfgr-cjwv-66j6"
+   ],
+   "risk_score": 0.3115,
+   "reason": "CVSS 6.2 (cna, v3.1); EPSS 0.0031 (percentile 0.24975); fix: upgrade to 7.8.6; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "tedious",
+   "version": "19.2.2",
+   "cve_ids": [
+    "CVE-2026-150442"
+   ],
+   "osv_ids": [
+    "GHSA-2mw9-3rwf-qwcg"
+   ],
+   "risk_score": 0.2999,
+   "reason": "CVSS 5.9 (cna, v3.1); EPSS 0.00984 (percentile 0.64173); fix: upgrade to 20.4.1; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "axios",
+   "version": "0.34.0",
+   "cve_ids": [
+    "CVE-2026-144616"
+   ],
+   "osv_ids": [
+    "GHSA-26pv-57r2-4g6r"
+   ],
+   "risk_score": 0.2993,
+   "reason": "CVSS 5.9 (cna, v3.1); EPSS 0.00869 (percentile 0.60617); fix: upgrade to 0.36.0; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "minimatch",
+   "version": "10.2.6",
+   "cve_ids": [
+    "CVE-2026-140006"
+   ],
+   "osv_ids": [
+    "GHSA-c859-jr93-m5j4"
+   ],
+   "risk_score": 0.2722,
+   "reason": "CVSS 5.4 (cna, v3.1); EPSS 0.0043 (percentile 0.3867); fix: upgrade to 11.0.8; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "domutils",
+   "version": "3.2.2",
+   "cve_ids": [
+    "CVE-2026-145167"
+   ],
+   "osv_ids": [
+    "GHSA-f3vc-4w2g-4762"
+   ],
+   "risk_score": 0.2704,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.01083 (percentile 0.67046); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "domutils",
+   "version": "3.2.2",
+   "cve_ids": [
+    "CVE-2026-145166"
+   ],
+   "osv_ids": [
+    "GHSA-5pwf-qwq7-cwxj"
+   ],
+   "risk_score": 0.2703,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.01069 (percentile 0.66702); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "domutils",
+   "version": "3.2.2",
+   "cve_ids": [
+    "CVE-2026-145168"
+   ],
+   "osv_ids": [
+    "GHSA-qx47-vpjg-465w"
+   ],
+   "risk_score": 0.2703,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.01069 (percentile 0.66702); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "domutils",
+   "version": "3.2.2",
+   "cve_ids": [
+    "CVE-2026-145158"
+   ],
+   "osv_ids": [
+    "GHSA-pvqx-4ghw-x6gp"
+   ],
+   "risk_score": 0.2699,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00971 (percentile 0.63784); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "fast-xml-parser",
+   "version": "5.8.0",
+   "cve_ids": [
+    "CVE-2026-141469"
+   ],
+   "osv_ids": [
+    "GHSA-7cfw-w2rf-f3jc"
+   ],
+   "risk_score": 0.2696,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00912 (percentile 0.61876); fix: upgrade to 5.12.1; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "css-what",
+   "version": "6.2.2",
+   "cve_ids": [
+    "CVE-2026-141400"
+   ],
+   "osv_ids": [
+    "GHSA-2xp8-p559-r942"
+   ],
+   "risk_score": 0.2692,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00844 (percentile 0.5981); fix: upgrade to 8.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "css-what",
+   "version": "6.2.2",
+   "cve_ids": [
+    "CVE-2026-141399"
+   ],
+   "osv_ids": [
+    "GHSA-9j36-46c5-8qff"
+   ],
+   "risk_score": 0.2687,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00738 (percentile 0.56272); fix: upgrade to 8.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "css-what",
+   "version": "6.2.2",
+   "cve_ids": [
+    "CVE-2026-141401"
+   ],
+   "osv_ids": [
+    "GHSA-4x64-245j-54h4"
+   ],
+   "risk_score": 0.2683,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00653 (percentile 0.52761); fix: upgrade to 8.1.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "terser",
+   "version": "5.15.1",
+   "cve_ids": [
+    "CVE-2026-140012"
+   ],
+   "osv_ids": [
+    "GHSA-6jpm-p5cq-9q44"
+   ],
+   "risk_score": 0.2682,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00638 (percentile 0.52023); fix: upgrade to 5.51.3; scope dev, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "dev",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "jsonata",
+   "version": "2.2.0",
+   "cve_ids": [
+    "CVE-2026-12208"
+   ],
+   "osv_ids": [
+    "GHSA-663r-x48j-fg8p"
+   ],
+   "risk_score": 0.2666,
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00314 (percentile 0.25577); fix: upgrade to 2.2.1; scope prod, relationship direct; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "direct",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "fast-xml-parser",
+   "version": "5.8.0",
+   "cve_ids": [
+    "CVE-2026-126066"
+   ],
+   "osv_ids": [
+    "GHSA-474x-hrwr-fgx4"
+   ],
+   "risk_score": 0.1872,
+   "reason": "CVSS 3.7 (cna, v3.1); EPSS 0.0044 (percentile 0.39553); fix: upgrade to 5.12.0; scope prod, relationship transitive; path app",
+   "file": "package-lock.json",
+   "dependency_scope": "prod",
+   "relationship": "transitive",
+   "path_scope": "app"
+  }
+ ],
+ "schema_version": 1,
+ "results": [
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-better-auth-cookie-secure.ts",
+   "start_line": 14,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-cookie-secure.ts:14",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 11
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-better-auth-offline.ts",
+   "start_line": 14,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-offline.ts:14",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 13
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-better-auth-two-factor.ts",
+   "start_line": 14,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-two-factor.ts:14",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 10
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-better-auth-xff-rate-limit.ts",
+   "start_line": 15,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-better-auth-xff-rate-limit.ts:15",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 15
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-initial-admin-env.ts",
+   "start_line": 14,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-initial-admin-env.ts:14",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 16
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-initial-admin.ts",
+   "start_line": 13,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-initial-admin.ts:13",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 17
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "test/backend-test/test-monitor-beat.ts",
+   "start_line": 35,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/backend-test/test-monitor-beat.ts:35",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 1703,
+    "position": 18
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/e2e/specs/disable-auth.spec.js",
+   "start_line": 5,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/e2e/specs/disable-auth.spec.js:5",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 18,
+    "position": 21
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/e2e/specs/metrics.spec.js",
+   "start_line": 6,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/e2e/specs/metrics.spec.js:6",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 18,
+    "position": 22
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/e2e/specs/two-factor.spec.js",
+   "start_line": 6,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/e2e/specs/two-factor.spec.js:6",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 18,
+    "position": 25
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "test/manual-test-radius-tls/certs/redis.key",
+   "start_line": 1,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/manual-test-radius-tls/certs/redis.key:1",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 1703,
+    "position": 23
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/test-dashboard-performance.mts",
+   "start_line": 13,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret genuine (p=0.9999) at test/test-dashboard-performance.mts:13",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 24
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-better-auth-offline.ts",
+   "start_line": 15,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9998,
+   "message": "secret genuine (p=0.9998) at test/backend-test/test-better-auth-offline.ts:15",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9998,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 14
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/test-better-auth.ts",
+   "start_line": 50,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9998,
+   "message": "secret genuine (p=0.9998) at test/backend-test/test-better-auth.ts:50",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9998,
+    "context_found": true,
+    "secret_length": 19,
+    "position": 12
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-serverchan.js",
+   "start_line": 22,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9997,
+   "message": "secret genuine (p=0.9997) at test/backend-test/notification-providers/test-serverchan.js:22",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9997,
+    "context_found": true,
+    "secret_length": 34,
+    "position": 3
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-serverchan.js",
+   "start_line": 40,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9997,
+   "message": "secret genuine (p=0.9997) at test/backend-test/notification-providers/test-serverchan.js:40",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9997,
+    "context_found": true,
+    "secret_length": 34,
+    "position": 4
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-serverchan.js",
+   "start_line": 129,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.9997,
+   "message": "secret genuine (p=0.9997) at test/backend-test/notification-providers/test-serverchan.js:129",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.9997,
+    "context_found": true,
+    "secret_length": 34,
+    "position": 8
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-serverchan.js",
+   "start_line": 77,
+   "category": "genuine",
+   "score_kind": "classifier_prob",
+   "score": 0.994,
+   "message": "secret genuine (p=0.994) at test/backend-test/notification-providers/test-serverchan.js:77",
+   "decision": "BLOCK",
+   "properties": {
+    "prob": 0.994,
+    "context_found": true,
+    "secret_length": 15,
+    "position": 7
+   },
+   "sarif_level": "error"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-trigv.js",
+   "start_line": 10,
+   "category": "placeholder_or_weak",
+   "score_kind": "classifier_prob",
+   "score": 0.9942,
+   "message": "secret placeholder_or_weak (p=0.9942) at test/backend-test/notification-providers/test-trigv.js:10",
+   "decision": "WARN",
+   "properties": {
+    "prob": 0.9942,
+    "context_found": true,
+    "secret_length": 14,
+    "position": 9
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-serverchan.js",
+   "start_line": 64,
+   "category": "placeholder_or_weak",
+   "score_kind": "classifier_prob",
+   "score": 0.826,
+   "message": "secret placeholder_or_weak (p=0.826) at test/backend-test/notification-providers/test-serverchan.js:64",
+   "decision": "WARN",
+   "properties": {
+    "prob": 0.826,
+    "context_found": true,
+    "secret_length": 16,
+    "position": 6
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-145164",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.3825,
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.01498 (percentile 0.75772); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "domutils",
+    "version": "3.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-145164"
+    ],
+    "osv_ids": [
+     "GHSA-67qx-9g9r-35qr"
+    ],
+    "fix_version": "4.1.0",
+    "cvss": 7.5,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.01498,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-145165",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.3819,
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.01384 (percentile 0.73832); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "domutils",
+    "version": "3.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-145165"
+    ],
+    "osv_ids": [
+     "GHSA-42h4-gpjh-8xhf"
+    ],
+    "fix_version": "4.1.0",
+    "cvss": 7.5,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.01384,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140009",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.38,
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.00994 (percentile 0.64484); fix: upgrade to 8.23.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "ws",
+    "version": "8.21.3",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140009"
+    ],
+    "osv_ids": [
+     "GHSA-37g9-w4hg-h9qr"
+    ],
+    "fix_version": "8.23.0",
+    "cvss": 7.5,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.00994,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-133245",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.3782,
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.00637 (percentile 0.52007); fix: upgrade to 8.1.1; scope prod, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "parse5",
+    "version": "7.3.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-133245"
+    ],
+    "osv_ids": [
+     "GHSA-wp8c-jm64-5g84"
+    ],
+    "fix_version": "8.1.1",
+    "cvss": 7.5,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.00637,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-139877",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.3737,
+   "message": "CVSS 7.4 (cna, v3.1); EPSS 0.00741 (percentile 0.56373); fix: upgrade to 3.25.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "mysql2",
+    "version": "3.24.6",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-139877"
+    ],
+    "osv_ids": [
+     "GHSA-f763-mv98-7rv9"
+    ],
+    "fix_version": "3.25.0",
+    "cvss": 7.4,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.00741,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-126837",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.3712,
+   "message": "CVSS 7.4 (cna, v3.1); EPSS 0.00242 (percentile 0.15823); fix: upgrade to 7.8.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "mongodb",
+    "version": "4.17.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-126837"
+    ],
+    "osv_ids": [
+     "GHSA-qmhq-mh7j-xr7c"
+    ],
+    "fix_version": "7.8.0",
+    "cvss": 7.4,
+    "cvss_source": "cna@mongodb.com",
+    "epss": 0.00242,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-118664",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.2 for reference only; EPSS 0.00422 (percentile 0.38003); GHSA: HIGH, not used for the decision; fix: upgrade to 0.5.1; scope dev, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "decode-uri-component",
+    "version": "0.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-118664"
+    ],
+    "osv_ids": [
+     "GHSA-qr28-fpjm-wq7f"
+    ],
+    "fix_version": "0.5.1",
+    "epss": 0.00422,
+    "in_kev": false,
+    "dependency_scope": "dev",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-118764",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.9 for reference only; EPSS 0.00409 (percentile 0.36699); GHSA: MODERATE, not used for the decision; fix: upgrade to 11.0.1; scope prod, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "minimatch",
+    "version": "10.2.6",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-118764"
+    ],
+    "osv_ids": [
+     "GHSA-g3hv-75wg-m249"
+    ],
+    "fix_version": "11.0.1",
+    "epss": 0.00409,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-137196",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.00835 (percentile 0.59515); GHSA: MODERATE, not used for the decision; fix: upgrade to 14.0.6; scope prod, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "glob",
+    "version": "13.0.7",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-137196"
+    ],
+    "osv_ids": [
+     "GHSA-qxr8-q827-836c"
+    ],
+    "fix_version": "14.0.6",
+    "epss": 0.00835,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140118",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00826 (percentile 0.59259); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140118"
+    ],
+    "osv_ids": [
+     "GHSA-343g-5v7x-x325"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00826,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140119",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00826 (percentile 0.59259); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140119"
+    ],
+    "osv_ids": [
+     "GHSA-5qxq-cgm8-6j7r"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00826,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140229",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00854 (percentile 0.6015); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140229"
+    ],
+    "osv_ids": [
+     "GHSA-9239-v992-p74f"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00854,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140230",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00877 (percentile 0.60861); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140230"
+    ],
+    "osv_ids": [
+     "GHSA-xm6h-2993-3ch9"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00877,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140231",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00691 (percentile 0.54476); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140231"
+    ],
+    "osv_ids": [
+     "GHSA-9hmx-4f52-v64x"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00691,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140234",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00691 (percentile 0.54476); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140234"
+    ],
+    "osv_ids": [
+     "GHSA-wpwg-r92p-fjjh"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00691,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140235",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00826 (percentile 0.59261); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140235"
+    ],
+    "osv_ids": [
+     "GHSA-rgjp-p5j7-w36x"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00826,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140236",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00734 (percentile 0.56109); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140236"
+    ],
+    "osv_ids": [
+     "GHSA-qv2w-fc3h-pm27"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00734,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140237",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.9 for reference only; EPSS 0.00332 (percentile 0.27761); GHSA: MODERATE, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140237"
+    ],
+    "osv_ids": [
+     "GHSA-p96f-8xj2-g85p"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00332,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140238",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.01159 (percentile 0.68885); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140238"
+    ],
+    "osv_ids": [
+     "GHSA-mpg7-vg3p-wc3m"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.01159,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140239",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00438 (percentile 0.39398); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140239"
+    ],
+    "osv_ids": [
+     "GHSA-ffhw-4r4q-5cwv"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00438,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140240",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00854 (percentile 0.6015); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.2; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140240"
+    ],
+    "osv_ids": [
+     "GHSA-7c32-79xj-j3jp"
+    ],
+    "fix_version": "8.0.2",
+    "epss": 0.00854,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140241",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00826 (percentile 0.5926); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140241"
+    ],
+    "osv_ids": [
+     "GHSA-72fp-85cc-g945"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00826,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140244",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140244"
+    ],
+    "osv_ids": [
+     "GHSA-mhqm-9wj8-w7r4"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00929,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140245",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00986 (percentile 0.64248); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140245"
+    ],
+    "osv_ids": [
+     "GHSA-jmj2-9c5q-vw73"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00986,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140246",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.6244); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140246"
+    ],
+    "osv_ids": [
+     "GHSA-hqgx-p3r3-2cfg"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00929,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140247",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140247"
+    ],
+    "osv_ids": [
+     "GHSA-gvrf-jx37-rjv5"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00929,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140248",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140248"
+    ],
+    "osv_ids": [
+     "GHSA-6wwr-g865-f46r"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00929,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140249",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.6244); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140249"
+    ],
+    "osv_ids": [
+     "GHSA-4pf9-5fpx-xmr6"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00929,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140250",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.2 for reference only; EPSS 0.00929 (percentile 0.62439); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140250"
+    ],
+    "osv_ids": [
+     "GHSA-3wwj-8j6r-q339"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00929,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140251",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00579 (percentile 0.48954); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140251"
+    ],
+    "osv_ids": [
+     "GHSA-98v3-7xjr-fg83"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00579,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140252",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 7.1 for reference only; EPSS 0.00659 (percentile 0.53051); GHSA: HIGH, not used for the decision; fix: upgrade to 8.0.0; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "tar",
+    "version": "7.5.24",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140252"
+    ],
+    "osv_ids": [
+     "GHSA-25mm-r35j-6hgm"
+    ],
+    "fix_version": "8.0.0",
+    "epss": 0.00659,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-144292",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 7.6 for reference only; EPSS 0.01158 (percentile 0.68885); GHSA: HIGH, not used for the decision; fix: upgrade to 3.5.0; scope dev, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "dompurify",
+    "version": "3.4.18",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-144292"
+    ],
+    "osv_ids": [
+     "GHSA-hrxw-jjj6-2g2j"
+    ],
+    "fix_version": "3.5.0",
+    "epss": 0.01158,
+    "in_kev": false,
+    "dependency_scope": "dev",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-45822",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.6 for reference only; EPSS 0.00404 (percentile 0.36226); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.5.0; scope dev, relationship transitive; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "decode-uri-component",
+    "version": "0.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-45822"
+    ],
+    "osv_ids": [
+     "GHSA-vcc3-ghjq-m6fr"
+    ],
+    "fix_version": "0.5.0",
+    "epss": 0.00404,
+    "in_kev": false,
+    "dependency_scope": "dev",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-77414",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 9.3 for reference only; EPSS 0.00432 (percentile 0.38784); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2.2.1; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "jsonata",
+    "version": "2.2.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-77414"
+    ],
+    "osv_ids": [
+     "GHSA-2943-5xfg-gq5f"
+    ],
+    "fix_version": "2.2.1",
+    "epss": 0.00432,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-77415",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "unknown",
+   "score_kind": "risk_r",
+   "score": null,
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 9.3 for reference only; EPSS 0.00822 (percentile 0.59149); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2.2.1; scope prod, relationship direct; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "jsonata",
+    "version": "2.2.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-77415"
+    ],
+    "osv_ids": [
+     "GHSA-66mm-25pp-rfff"
+    ],
+    "fix_version": "2.2.1",
+    "epss": 0.00822,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/bg-BG.json",
+   "start_line": 1734,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/bg-BG.json:1734",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 0
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/ca.json",
+   "start_line": 1661,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/ca.json:1661",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 2
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/en.json",
+   "start_line": 1413,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/en.json:1413",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 1
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/en_GB.json",
+   "start_line": 1618,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/en_GB.json:1618",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 19
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/gl.json",
+   "start_line": 1401,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/gl.json:1401",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 26
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/hr-HR.json",
+   "start_line": 1715,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/hr-HR.json:1715",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 28
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/pt-BR.json",
+   "start_line": 1711,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/pt-BR.json:1711",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 32
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/sk.json",
+   "start_line": 1702,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/sk.json:1702",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 29
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/sv-SE.json",
+   "start_line": 1696,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/sv-SE.json:1696",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 31
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/uk-UA.json",
+   "start_line": 1695,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/uk-UA.json:1695",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 75,
+    "position": 30
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "src/lang/zh-CN.json",
+   "start_line": 1751,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at src/lang/zh-CN.json:1751",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 74,
+    "position": 27
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "test/backend-test/monitors/test-sftp.js",
+   "start_line": 294,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9998,
+   "message": "secret no_leak (p=0.9998) at test/backend-test/monitors/test-sftp.js:294",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9998,
+    "context_found": true,
+    "secret_length": 83,
+    "position": 20
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "generic-api-key",
+   "uri": "test/backend-test/notification-providers/test-serverchan.js",
+   "start_line": 52,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9993,
+   "message": "secret no_leak (p=0.9993) at test/backend-test/notification-providers/test-serverchan.js:52",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9993,
+    "context_found": true,
+    "secret_length": 31,
+    "position": 5
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-137201",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.3115,
+   "message": "CVSS 6.2 (cna, v3.1); EPSS 0.0031 (percentile 0.24975); fix: upgrade to 7.8.6; scope prod, relationship direct; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "semver",
+    "version": "7.5.4",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-137201"
+    ],
+    "osv_ids": [
+     "GHSA-rfgr-cjwv-66j6"
+    ],
+    "fix_version": "7.8.6",
+    "cvss": 6.2,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.0031,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-150442",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2999,
+   "message": "CVSS 5.9 (cna, v3.1); EPSS 0.00984 (percentile 0.64173); fix: upgrade to 20.4.1; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "tedious",
+    "version": "19.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-150442"
+    ],
+    "osv_ids": [
+     "GHSA-2mw9-3rwf-qwcg"
+    ],
+    "fix_version": "20.4.1",
+    "cvss": 5.9,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.00984,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-144616",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2993,
+   "message": "CVSS 5.9 (cna, v3.1); EPSS 0.00869 (percentile 0.60617); fix: upgrade to 0.36.0; scope prod, relationship direct; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "axios",
+    "version": "0.34.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-144616"
+    ],
+    "osv_ids": [
+     "GHSA-26pv-57r2-4g6r"
+    ],
+    "fix_version": "0.36.0",
+    "cvss": 5.9,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.00869,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140006",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2722,
+   "message": "CVSS 5.4 (cna, v3.1); EPSS 0.0043 (percentile 0.3867); fix: upgrade to 11.0.8; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "minimatch",
+    "version": "10.2.6",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140006"
+    ],
+    "osv_ids": [
+     "GHSA-c859-jr93-m5j4"
+    ],
+    "fix_version": "11.0.8",
+    "cvss": 5.4,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.0043,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-145167",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2704,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.01083 (percentile 0.67046); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "domutils",
+    "version": "3.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-145167"
+    ],
+    "osv_ids": [
+     "GHSA-f3vc-4w2g-4762"
+    ],
+    "fix_version": "4.1.0",
+    "cvss": 5.3,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.01083,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-145166",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2703,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.01069 (percentile 0.66702); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "domutils",
+    "version": "3.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-145166"
+    ],
+    "osv_ids": [
+     "GHSA-5pwf-qwq7-cwxj"
+    ],
+    "fix_version": "4.1.0",
+    "cvss": 5.3,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.01069,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-145168",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2703,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.01069 (percentile 0.66702); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "domutils",
+    "version": "3.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-145168"
+    ],
+    "osv_ids": [
+     "GHSA-qx47-vpjg-465w"
+    ],
+    "fix_version": "4.1.0",
+    "cvss": 5.3,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.01069,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-145158",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2699,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00971 (percentile 0.63784); fix: upgrade to 4.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "domutils",
+    "version": "3.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-145158"
+    ],
+    "osv_ids": [
+     "GHSA-pvqx-4ghw-x6gp"
+    ],
+    "fix_version": "4.1.0",
+    "cvss": 5.3,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.00971,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-141469",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2696,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00912 (percentile 0.61876); fix: upgrade to 5.12.1; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "fast-xml-parser",
+    "version": "5.8.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-141469"
+    ],
+    "osv_ids": [
+     "GHSA-7cfw-w2rf-f3jc"
+    ],
+    "fix_version": "5.12.1",
+    "cvss": 5.3,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.00912,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-141400",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2692,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00844 (percentile 0.5981); fix: upgrade to 8.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "css-what",
+    "version": "6.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-141400"
+    ],
+    "osv_ids": [
+     "GHSA-2xp8-p559-r942"
+    ],
+    "fix_version": "8.1.0",
+    "cvss": 5.3,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.00844,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-141399",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2687,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00738 (percentile 0.56272); fix: upgrade to 8.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "css-what",
+    "version": "6.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-141399"
+    ],
+    "osv_ids": [
+     "GHSA-9j36-46c5-8qff"
+    ],
+    "fix_version": "8.1.0",
+    "cvss": 5.3,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.00738,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-141401",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2683,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00653 (percentile 0.52761); fix: upgrade to 8.1.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "css-what",
+    "version": "6.2.2",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-141401"
+    ],
+    "osv_ids": [
+     "GHSA-4x64-245j-54h4"
+    ],
+    "fix_version": "8.1.0",
+    "cvss": 5.3,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.00653,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-140012",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2682,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00638 (percentile 0.52023); fix: upgrade to 5.51.3; scope dev, relationship direct; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "terser",
+    "version": "5.15.1",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-140012"
+    ],
+    "osv_ids": [
+     "GHSA-6jpm-p5cq-9q44"
+    ],
+    "fix_version": "5.51.3",
+    "cvss": 5.3,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.00638,
+    "in_kev": false,
+    "dependency_scope": "dev",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-12208",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2666,
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00314 (percentile 0.25577); fix: upgrade to 2.2.1; scope prod, relationship direct; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "jsonata",
+    "version": "2.2.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-12208"
+    ],
+    "osv_ids": [
+     "GHSA-663r-x48j-fg8p"
+    ],
+    "fix_version": "2.2.1",
+    "cvss": 5.3,
+    "cvss_source": "cna@vuldb.com",
+    "epss": 0.00314,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "direct",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-126066",
+   "uri": "package-lock.json",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.1872,
+   "message": "CVSS 3.7 (cna, v3.1); EPSS 0.0044 (percentile 0.39553); fix: upgrade to 5.12.0; scope prod, relationship transitive; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "fast-xml-parser",
+    "version": "5.8.0",
+    "ecosystem": "npm",
+    "cve_ids": [
+     "CVE-2026-126066"
+    ],
+    "osv_ids": [
+     "GHSA-474x-hrwr-fgx4"
+    ],
+    "fix_version": "5.12.0",
+    "cvss": 3.7,
+    "cvss_source": "security-advisories@github.com",
+    "epss": 0.0044,
+    "in_kev": false,
+    "dependency_scope": "prod",
+    "relationship": "transitive",
+    "path_scope": "app",
+    "manifest_path": "package-lock.json"
+   },
+   "sarif_level": "note"
+  }
+ ],
+ "run": {
+  "repository": "thanhhuyenn24/uptime-kuma",
+  "run_id": "52243797601",
+  "run_attempt": "1",
+  "cache_mode": "warm",
+  "fault": "none",
+  "times": {
+   "nvd": 44.59,
+   "epss": 0.15,
+   "kev": 0.1,
+   "adapter": 0.06,
+   "osv_scanner": 1.53
+  },
+  "requests": {
+   "nvd": 50,
+   "epss": 1,
+   "kev": 1
+  },
+  "job_seconds": 67.2
+ }
+}
