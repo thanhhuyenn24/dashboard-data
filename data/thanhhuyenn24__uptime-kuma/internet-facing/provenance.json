@@ -1,0 +1,33 @@
+{
+ "source": "actions",
+ "repository": "thanhhuyenn24/uptime-kuma",
+ "app_commit": "e351a0fe2a32783334875a346da1ecd02f3e5faa",
+ "gate_commit": "9fcace055ec7b9a17f21fe0e425d8f4882974099",
+ "run_time": "2026-12-28T07:00:38+00:00",
+ "run_id": "52243797601",
+ "run_url": "https://github.com/thanhhuyenn24/uptime-kuma/actions/runs/52243797601",
+ "context": "internet-facing",
+ "decision": "BLOCK",
+ "files": [
+  {
+   "name": "osv.json",
+   "sha256": "621f463ef8291a0c10b75343a98d52163ef48d715add1b94aeb52940021cc560"
+  },
+  {
+   "name": "signals.json",
+   "sha256": "27b1748fd7968d6040cdbf0125bb68a382220b39185082365ade3c5e37e0091f"
+  },
+  {
+   "name": "layer2-report.json",
+   "sha256": "2f64cb875b13fd8df0ac63a7823d0d5b98c6d025a4fe20c92d847375088970db"
+  },
+  {
+   "name": "layer1-masked.json",
+   "sha256": "f6b9224a92636950db7b0838c656b59d26131f17877bf61faf6e481b0f905024"
+  },
+  {
+   "name": "gate-decision.json",
+   "sha256": "5772dd6a31770c8110e68fba34c1a2a7c9acf9d7133c4af7c43ab43ac3962450"
+  }
+ ]
+}
