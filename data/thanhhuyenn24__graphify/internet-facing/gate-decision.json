@@ -1,0 +1,392 @@
+{
+ "decision": "WARN",
+ "context": "internet-facing",
+ "counts": {
+  "PASS": 9,
+  "WARN": 1,
+  "BLOCK": 0
+ },
+ "findings": [
+  {
+   "decision": "WARN",
+   "layer": "dependency",
+   "class": "medium",
+   "package": "pypdf",
+   "version": "6.21.4",
+   "cve_ids": [
+    "CVE-2026-150312"
+   ],
+   "osv_ids": [
+    "GHSA-vxwm-8m4v-3m2w"
+   ],
+   "risk_score": 0.3793,
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.00856 (percentile 0.60217); fix: upgrade to 7.2.0; scope unknown, relationship unknown; path app",
+   "file": "uv.lock",
+   "dependency_scope": "unknown",
+   "relationship": "unknown",
+   "path_scope": "app"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_markdown_sections.py",
+   "version": "L117",
+   "cve_ids": [],
+   "osv_ids": [
+    "github-pat"
+   ],
+   "risk_score": 0.9999,
+   "file": "tests/test_markdown_sections.py",
+   "reason": "secret no_leak (p=0.9999) at tests/test_markdown_sections.py:117"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_injection_sentinel_coverage.py",
+   "version": "L76",
+   "cve_ids": [],
+   "osv_ids": [
+    "github-pat"
+   ],
+   "risk_score": 0.9998,
+   "file": "tests/test_injection_sentinel_coverage.py",
+   "reason": "secret no_leak (p=0.9998) at tests/test_injection_sentinel_coverage.py:76"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_markdown_sections.py",
+   "version": "L115",
+   "cve_ids": [],
+   "osv_ids": [
+    "github-pat"
+   ],
+   "risk_score": 0.9997,
+   "file": "tests/test_markdown_sections.py",
+   "reason": "secret no_leak (p=0.9997) at tests/test_markdown_sections.py:115"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_injection_sentinel_coverage.py",
+   "version": "L83",
+   "cve_ids": [],
+   "osv_ids": [
+    "github-pat"
+   ],
+   "risk_score": 0.9996,
+   "file": "tests/test_injection_sentinel_coverage.py",
+   "reason": "secret no_leak (p=0.9996) at tests/test_injection_sentinel_coverage.py:83"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_markdown_sections.py",
+   "version": "L24",
+   "cve_ids": [],
+   "osv_ids": [
+    "github-pat"
+   ],
+   "risk_score": 0.9996,
+   "file": "tests/test_markdown_sections.py",
+   "reason": "secret no_leak (p=0.9996) at tests/test_markdown_sections.py:24"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_injection_sentinel_coverage.py",
+   "version": "L72",
+   "cve_ids": [],
+   "osv_ids": [
+    "github-pat"
+   ],
+   "risk_score": 0.9994,
+   "file": "tests/test_injection_sentinel_coverage.py",
+   "reason": "secret no_leak (p=0.9994) at tests/test_injection_sentinel_coverage.py:72"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_security.py",
+   "version": "L676",
+   "cve_ids": [],
+   "osv_ids": [
+    "jwt"
+   ],
+   "risk_score": 0.9994,
+   "file": "tests/test_security.py",
+   "reason": "secret no_leak (p=0.9994) at tests/test_security.py:676"
+  },
+  {
+   "decision": "PASS",
+   "layer": "secret",
+   "class": "no_leak",
+   "package": "tests/test_security.py",
+   "version": "L675",
+   "cve_ids": [],
+   "osv_ids": [
+    "private-key"
+   ],
+   "risk_score": 0.9994,
+   "file": "tests/test_security.py",
+   "reason": "secret no_leak (p=0.9994) at tests/test_security.py:675"
+  },
+  {
+   "decision": "PASS",
+   "layer": "dependency",
+   "class": "low",
+   "package": "pillow",
+   "version": "13.0.0",
+   "cve_ids": [
+    "CVE-2026-137940"
+   ],
+   "osv_ids": [
+    "GHSA-rr9w-vmjp-9cg9"
+   ],
+   "risk_score": 0.2362,
+   "reason": "CVSS 4.7 (cna, v3.1); EPSS 0.00235 (percentile 0.14769); fix: none listed; scope unknown, relationship unknown; path app",
+   "file": "uv.lock",
+   "dependency_scope": "unknown",
+   "relationship": "unknown",
+   "path_scope": "app"
+  }
+ ],
+ "schema_version": 1,
+ "results": [
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-150312",
+   "uri": "uv.lock",
+   "start_line": null,
+   "category": "medium",
+   "score_kind": "risk_r",
+   "score": 0.3793,
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.00856 (percentile 0.60217); fix: upgrade to 7.2.0; scope unknown, relationship unknown; path app",
+   "decision": "WARN",
+   "properties": {
+    "package": "pypdf",
+    "version": "6.21.4",
+    "ecosystem": "PyPI",
+    "cve_ids": [
+     "CVE-2026-150312"
+    ],
+    "osv_ids": [
+     "GHSA-vxwm-8m4v-3m2w"
+    ],
+    "fix_version": "7.2.0",
+    "cvss": 7.5,
+    "cvss_source": "disclosure@vulncheck.com",
+    "epss": 0.00856,
+    "in_kev": false,
+    "dependency_scope": "unknown",
+    "relationship": "unknown",
+    "path_scope": "app",
+    "manifest_path": "uv.lock"
+   },
+   "sarif_level": "warning"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "github-pat",
+   "uri": "tests/test_markdown_sections.py",
+   "start_line": 117,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9999,
+   "message": "secret no_leak (p=0.9999) at tests/test_markdown_sections.py:117",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9999,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 5
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "github-pat",
+   "uri": "tests/test_injection_sentinel_coverage.py",
+   "start_line": 76,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9998,
+   "message": "secret no_leak (p=0.9998) at tests/test_injection_sentinel_coverage.py:76",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9998,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 1
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "github-pat",
+   "uri": "tests/test_markdown_sections.py",
+   "start_line": 115,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9997,
+   "message": "secret no_leak (p=0.9997) at tests/test_markdown_sections.py:115",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9997,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 4
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "github-pat",
+   "uri": "tests/test_injection_sentinel_coverage.py",
+   "start_line": 83,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9996,
+   "message": "secret no_leak (p=0.9996) at tests/test_injection_sentinel_coverage.py:83",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9996,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 2
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "github-pat",
+   "uri": "tests/test_markdown_sections.py",
+   "start_line": 24,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9996,
+   "message": "secret no_leak (p=0.9996) at tests/test_markdown_sections.py:24",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9996,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 3
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "github-pat",
+   "uri": "tests/test_injection_sentinel_coverage.py",
+   "start_line": 72,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9994,
+   "message": "secret no_leak (p=0.9994) at tests/test_injection_sentinel_coverage.py:72",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9994,
+    "context_found": true,
+    "secret_length": 40,
+    "position": 0
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "jwt",
+   "uri": "tests/test_security.py",
+   "start_line": 676,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9994,
+   "message": "secret no_leak (p=0.9994) at tests/test_security.py:676",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9994,
+    "context_found": true,
+    "secret_length": 60,
+    "position": 6
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer1",
+   "rule_id": "private-key",
+   "uri": "tests/test_security.py",
+   "start_line": 675,
+   "category": "no_leak",
+   "score_kind": "classifier_prob",
+   "score": 0.9994,
+   "message": "secret no_leak (p=0.9994) at tests/test_security.py:675",
+   "decision": "PASS",
+   "properties": {
+    "prob": 0.9994,
+    "context_found": true,
+    "secret_length": 2811,
+    "position": 7
+   },
+   "sarif_level": "note"
+  },
+  {
+   "layer": "layer2",
+   "rule_id": "CVE-2026-137940",
+   "uri": "uv.lock",
+   "start_line": null,
+   "category": "low",
+   "score_kind": "risk_r",
+   "score": 0.2362,
+   "message": "CVSS 4.7 (cna, v3.1); EPSS 0.00235 (percentile 0.14769); fix: none listed; scope unknown, relationship unknown; path app",
+   "decision": "PASS",
+   "properties": {
+    "package": "pillow",
+    "version": "13.0.0",
+    "ecosystem": "PyPI",
+    "cve_ids": [
+     "CVE-2026-137940"
+    ],
+    "osv_ids": [
+     "GHSA-rr9w-vmjp-9cg9"
+    ],
+    "fix_version": "none",
+    "cvss": 4.7,
+    "cvss_source": "1a4f025a-074d-4105-b4e2-52bd8eabe2ea",
+    "epss": 0.00235,
+    "in_kev": false,
+    "dependency_scope": "unknown",
+    "relationship": "unknown",
+    "path_scope": "app",
+    "manifest_path": "uv.lock"
+   },
+   "sarif_level": "note"
+  }
+ ],
+ "run": {
+  "repository": "thanhhuyenn24/graphify",
+  "run_id": "52311766586",
+  "run_attempt": "1",
+  "cache_mode": "warm",
+  "fault": "none",
+  "times": {
+   "nvd": 2.02,
+   "epss": 0.18,
+   "kev": 0.15,
+   "adapter": 0.0,
+   "osv_scanner": 0.59
+  },
+  "requests": {
+   "nvd": 2,
+   "epss": 1,
+   "kev": 1
+  },
+  "job_seconds": 23.5
+ }
+}
