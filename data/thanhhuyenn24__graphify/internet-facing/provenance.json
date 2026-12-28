@@ -1,0 +1,33 @@
+{
+ "source": "actions",
+ "repository": "thanhhuyenn24/graphify",
+ "app_commit": "c8e4ac71dd0113510fe2983503f6870542b9512a",
+ "gate_commit": "9fcace055ec7b9a17f21fe0e425d8f4882974099",
+ "run_time": "2026-12-28T14:11:15+00:00",
+ "run_id": "52311766586",
+ "run_url": "https://github.com/thanhhuyenn24/graphify/actions/runs/52311766586",
+ "context": "internet-facing",
+ "decision": "WARN",
+ "files": [
+  {
+   "name": "osv.json",
+   "sha256": "f374def23a7702fd90d9fe4add8a8d903cc1ad3af7ab945169b3afe38dca717b"
+  },
+  {
+   "name": "signals.json",
+   "sha256": "bbc8192fee978a1fdf2bd27e2cb23140a382453de2171cc974482afb9f24f62d"
+  },
+  {
+   "name": "layer2-report.json",
+   "sha256": "66331973fcd5332123f67bc36bb72d51101705e8c468d961dead1487102bd679"
+  },
+  {
+   "name": "layer1-masked.json",
+   "sha256": "304f74490184dd8f56ffb053bafe6e832eeb592c4371af6eb68041fcdd09ab95"
+  },
+  {
+   "name": "gate-decision.json",
+   "sha256": "403eebcb1f17ac2df45363d724fbc3c7924d66137519c0280ba5ca13586056df"
+  }
+ ]
+}
