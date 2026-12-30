@@ -127,7 +127,7 @@
    "version": "L4",
    "cve_ids": [],
    "osv_ids": [
-    "jwt"
+    "generic-api-key"
    ],
    "risk_score": 0.9991,
    "file": "introduction/static/js/a7.js",
@@ -141,7 +141,7 @@
    "version": "L4",
    "cve_ids": [],
    "osv_ids": [
-    "generic-api-key"
+    "jwt"
    ],
    "risk_score": 0.9991,
    "file": "introduction/static/js/a7.js",
@@ -161,7 +161,7 @@
     "PYSEC-2026-4332"
    ],
    "risk_score": 0.4986,
-   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.01711 (percentile 0.78732); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.01711 (percentile 0.78778); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -180,7 +180,7 @@
     "GHSA-w889-685w-c8fh"
    ],
    "risk_score": 0.4965,
-   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.01303 (percentile 0.7216); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.01303 (percentile 0.72216); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -199,7 +199,7 @@
     "GHSA-332p-7hrc-92wf"
    ],
    "risk_score": 0.4951,
-   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.01019 (percentile 0.65202); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.01019 (percentile 0.65257); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -219,7 +219,7 @@
     "PYSEC-2026-4330"
    ],
    "risk_score": 0.4935,
-   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.00696 (percentile 0.54627); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 9.8 (nvd, v3.1); EPSS 0.00696 (percentile 0.54675); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -239,7 +239,7 @@
     "PYSEC-2026-4339"
    ],
    "risk_score": 0.4935,
-   "reason": "CVSS 9.8 (cna, v3.1); EPSS 0.00697 (percentile 0.54671); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 9.8 (cna, v3.1); EPSS 0.00697 (percentile 0.54719); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -259,7 +259,7 @@
     "PYSEC-2026-4363"
    ],
    "risk_score": 0.4582,
-   "reason": "CVSS 9.1 (nvd, v3.1); EPSS 0.00638 (percentile 0.52013); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 9.1 (nvd, v3.1); EPSS 0.00638 (percentile 0.52048); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -279,7 +279,7 @@
     "PYSEC-2026-4035"
    ],
    "risk_score": 0.4459,
-   "reason": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69603); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69659); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -299,7 +299,7 @@
     "PYSEC-2026-4035"
    ],
    "risk_score": 0.4459,
-   "reason": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69603); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69659); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -319,7 +319,7 @@
     "PYSEC-2026-1471"
    ],
    "risk_score": 0.4425,
-   "reason": "CVSS 8.8 (nvd, v3.1); EPSS 0.00508 (percentile 0.44607); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.8 (nvd, v3.1); EPSS 0.00508 (percentile 0.44613); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -338,7 +338,7 @@
     "GHSA-g7cr-3p24-7wf7"
    ],
    "risk_score": 0.4425,
-   "reason": "CVSS 8.8 (nvd, v3.1); EPSS 0.00492 (percentile 0.43547); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.8 (nvd, v3.1); EPSS 0.00492 (percentile 0.43555); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -358,7 +358,7 @@
     "PYSEC-2026-1472"
    ],
    "risk_score": 0.4415,
-   "reason": "CVSS 8.8 (nvd, v3.1); EPSS 0.00307 (percentile 0.24628); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.8 (nvd, v3.1); EPSS 0.00307 (percentile 0.24592); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -378,7 +378,7 @@
     "PYSEC-2026-4327"
    ],
    "risk_score": 0.413,
-   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.006 (percentile 0.50076); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.006 (percentile 0.50109); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -397,7 +397,7 @@
     "GHSA-c6hw-5grf-ff96"
    ],
    "risk_score": 0.413,
-   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.00603 (percentile 0.50187); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.00603 (percentile 0.50221); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -416,7 +416,7 @@
     "GHSA-462x-pgg6-55fp"
    ],
    "risk_score": 0.4126,
-   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.00518 (percentile 0.45337); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.00518 (percentile 0.45364); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -436,7 +436,7 @@
     "PYSEC-2023-192"
    ],
    "risk_score": 0.4118,
-   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73363); fix: upgrade to 1.26.17; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73418); fix: upgrade to 1.26.17; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -456,7 +456,7 @@
     "PYSEC-2023-192"
    ],
    "risk_score": 0.4118,
-   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73363); fix: upgrade to 1.26.17; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73418); fix: upgrade to 1.26.17; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -476,7 +476,7 @@
     "PYSEC-2026-4183"
    ],
    "risk_score": 0.4108,
-   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.00167 (percentile 0.05739); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.2 (nvd, v3.1); EPSS 0.00167 (percentile 0.05706); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -516,7 +516,7 @@
     "PYSEC-2026-4175"
    ],
    "risk_score": 0.4062,
-   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16103); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16075); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -536,7 +536,7 @@
     "PYSEC-2026-4175"
    ],
    "risk_score": 0.4062,
-   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16103); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16075); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -556,7 +556,7 @@
     "PYSEC-2026-1475"
    ],
    "risk_score": 0.3926,
-   "reason": "CVSS 7.8 (adp, v3.1); EPSS 0.00522 (percentile 0.45573); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.8 (adp, v3.1); EPSS 0.00522 (percentile 0.456); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -576,7 +576,7 @@
     "PYSEC-2026-2043"
    ],
    "risk_score": 0.392,
-   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89516); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89539); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -596,7 +596,7 @@
     "PYSEC-2026-2043"
    ],
    "risk_score": 0.392,
-   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89516); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89539); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -616,7 +616,7 @@
     "PYSEC-2026-2043"
    ],
    "risk_score": 0.392,
-   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89516); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89539); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -636,7 +636,7 @@
     "PYSEC-2026-1940"
    ],
    "risk_score": 0.3912,
-   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03237 (percentile 0.89005); fix: upgrade to 0.5.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.03237 (percentile 0.89031); fix: upgrade to 0.5.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -656,7 +656,7 @@
     "PYSEC-2026-1996"
    ],
    "risk_score": 0.3907,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88617); fix: upgrade to 2.6.3; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88643); fix: upgrade to 2.6.3; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -676,7 +676,7 @@
     "PYSEC-2026-1996"
    ],
    "risk_score": 0.3907,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88617); fix: upgrade to 2.6.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88643); fix: upgrade to 2.6.3; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -696,7 +696,7 @@
     "PYSEC-2026-1283"
    ],
    "risk_score": 0.3825,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01491 (percentile 0.75622); fix: upgrade to 42.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01491 (percentile 0.75674); fix: upgrade to 42.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -716,7 +716,7 @@
     "PYSEC-2023-58"
    ],
    "risk_score": 0.3824,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01488 (percentile 0.75565); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01488 (percentile 0.75618); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -736,7 +736,7 @@
     "PYSEC-2024-60"
    ],
    "risk_score": 0.3819,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01386 (percentile 0.73839); fix: upgrade to 3.7; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01386 (percentile 0.73892); fix: upgrade to 3.7; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -756,7 +756,7 @@
     "PYSEC-2023-221"
    ],
    "risk_score": 0.3814,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71872); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71922); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -776,7 +776,7 @@
     "PYSEC-2023-221"
    ],
    "risk_score": 0.3814,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71872); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71922); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -796,7 +796,7 @@
     "PYSEC-2023-254"
    ],
    "risk_score": 0.3809,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01183 (percentile 0.69517); fix: upgrade to 41.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01183 (percentile 0.69574); fix: upgrade to 41.0.6; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -816,7 +816,7 @@
     "PYSEC-2026-3417"
    ],
    "risk_score": 0.3805,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67332); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67389); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -836,7 +836,7 @@
     "PYSEC-2026-3417"
    ],
    "risk_score": 0.3805,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67332); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67389); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -856,7 +856,7 @@
     "PYSEC-2026-3417"
    ],
    "risk_score": 0.3805,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67332); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67389); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -876,7 +876,7 @@
     "PYSEC-2024-230"
    ],
    "risk_score": 0.3802,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01049 (percentile 0.66038); fix: upgrade to 2024.7.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.01049 (percentile 0.66094); fix: upgrade to 2024.7.4; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -896,7 +896,7 @@
     "PYSEC-2023-87"
    ],
    "risk_score": 0.3799,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0098 (percentile 0.64069); fix: upgrade to 0.4.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0098 (percentile 0.64124); fix: upgrade to 0.4.4; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -916,7 +916,7 @@
     "PYSEC-2024-225"
    ],
    "risk_score": 0.3792,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00831 (percentile 0.59384); fix: upgrade to 42.0.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00831 (percentile 0.59441); fix: upgrade to 42.0.4; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -936,7 +936,7 @@
     "PYSEC-2026-1994"
    ],
    "risk_score": 0.3787,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55975); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -956,7 +956,7 @@
     "PYSEC-2026-1998"
    ],
    "risk_score": 0.3787,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55974); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -976,7 +976,7 @@
     "PYSEC-2026-1994"
    ],
    "risk_score": 0.3787,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55975); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -996,7 +996,7 @@
     "PYSEC-2026-1998"
    ],
    "risk_score": 0.3787,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55974); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1016,7 +1016,7 @@
     "PYSEC-2026-4328"
    ],
    "risk_score": 0.3785,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00694 (percentile 0.54571); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00694 (percentile 0.54617); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1035,7 +1035,7 @@
     "GHSA-74r2-7ff9-mjj2"
    ],
    "risk_score": 0.3782,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00649 (percentile 0.52588); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00649 (percentile 0.52626); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1054,7 +1054,7 @@
     "GHSA-22hg-r758-rrw9"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00593 (percentile 0.49684); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00593 (percentile 0.49717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1073,7 +1073,7 @@
     "GHSA-65qm-jvmh-6pqg"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49764); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49797); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1093,7 +1093,7 @@
     "PYSEC-2026-4331"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49765); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49797); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1112,7 +1112,7 @@
     "GHSA-j4m9-6w36-pw47"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00592 (percentile 0.49654); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00592 (percentile 0.49686); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1131,7 +1131,7 @@
     "GHSA-jg86-v3jv-hrpm"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49765); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49798); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1150,7 +1150,7 @@
     "GHSA-mrfp-p49p-3hf2"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00604 (percentile 0.50272); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00604 (percentile 0.50304); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1169,7 +1169,7 @@
     "GHSA-p4wg-p73j-c528"
    ],
    "risk_score": 0.378,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49765); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49797); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1188,7 +1188,7 @@
     "GHSA-254f-3936-288h"
    ],
    "risk_score": 0.3779,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00581 (percentile 0.49067); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00581 (percentile 0.49097); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1207,7 +1207,7 @@
     "GHSA-5xm2-6676-qcp9"
    ],
    "risk_score": 0.3779,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.486); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.48627); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1226,7 +1226,7 @@
     "GHSA-f2g6-542v-9j58"
    ],
    "risk_score": 0.3779,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.486); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.48627); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1246,7 +1246,7 @@
     "PYSEC-2026-4329"
    ],
    "risk_score": 0.3777,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46195); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46219); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1266,7 +1266,7 @@
     "PYSEC-2026-4333"
    ],
    "risk_score": 0.3777,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46194); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46219); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1285,7 +1285,7 @@
     "GHSA-fc9g-5qg7-mf45"
    ],
    "risk_score": 0.3777,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00549 (percentile 0.47254); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00549 (percentile 0.47274); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1305,7 +1305,7 @@
     "PYSEC-2026-4335"
    ],
    "risk_score": 0.3777,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46195); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46218); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1325,7 +1325,7 @@
     "PYSEC-2026-4326"
    ],
    "risk_score": 0.3776,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0053 (percentile 0.461); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0053 (percentile 0.46125); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1344,7 +1344,7 @@
     "GHSA-gg2r-wvfm-q9rx"
    ],
    "risk_score": 0.3775,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00503 (percentile 0.44321); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00503 (percentile 0.44326); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1364,7 +1364,7 @@
     "PYSEC-2026-4177"
    ],
    "risk_score": 0.3772,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39577); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39576); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -1384,7 +1384,7 @@
     "PYSEC-2026-4177"
    ],
    "risk_score": 0.3772,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39577); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39576); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1404,7 +1404,7 @@
     "PYSEC-2026-4141"
    ],
    "risk_score": 0.3768,
-   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00354 (percentile 0.30439); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (nvd, v3.1); EPSS 0.00354 (percentile 0.30419); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1424,7 +1424,7 @@
     "PYSEC-2026-3698"
    ],
    "risk_score": 0.3767,
-   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.00337 (percentile 0.28329); fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.5 (cna, v3.1); EPSS 0.00337 (percentile 0.28306); fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1443,7 +1443,7 @@
     "GHSA-xmww-55xg-h3vc"
    ],
    "risk_score": 0.366,
-   "reason": "CVSS 7.3 (cna, v3.1); EPSS 0.00198 (percentile 0.09395); fix: upgrade to 0.6.1; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.3 (cna, v3.1); EPSS 0.00198 (percentile 0.09374); fix: upgrade to 0.6.1; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1463,7 +1463,7 @@
     "PYSEC-2026-4334"
    ],
    "risk_score": 0.3574,
-   "reason": "CVSS 7.1 (nvd, v3.1); EPSS 0.00475 (percentile 0.42304); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 7.1 (nvd, v3.1); EPSS 0.00475 (percentile 0.42308); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1483,7 +1483,7 @@
     "PYSEC-2026-4320"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41144); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship transitive; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41151); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -1503,7 +1503,7 @@
     "PYSEC-2026-4320"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41144); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41151); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1607,7 +1607,7 @@
     "PYSEC-2026-3553"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00262 (percentile 0.18448); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00262 (percentile 0.18412); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1626,7 +1626,7 @@
     "PYSEC-2026-3554"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.9 for reference only; EPSS 0.00244 (percentile 0.15984); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.9 for reference only; EPSS 0.00244 (percentile 0.15958); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1645,7 +1645,7 @@
     "GHSA-7984-qgvg-3j9c"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00369 (percentile 0.32171); GHSA: HIGH, not used for the decision; fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00369 (percentile 0.32163); GHSA: HIGH, not used for the decision; fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1681,7 +1681,7 @@
     "GHSA-wqgw-9xfh-qf2g"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00489 (percentile 0.43324); GHSA: MODERATE, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00489 (percentile 0.43337); GHSA: MODERATE, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1700,7 +1700,7 @@
     "GHSA-xcvg-w56q-r89m"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00477 (percentile 0.42502); GHSA: HIGH, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00477 (percentile 0.42506); GHSA: HIGH, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1737,7 +1737,7 @@
     "PYSEC-2026-3696"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.2 for reference only; EPSS 0.00174 (percentile 0.06557); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.2 for reference only; EPSS 0.00174 (percentile 0.06524); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1757,7 +1757,7 @@
     "PYSEC-2026-3923"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 5.1 for reference only; EPSS 0.00189 (percentile 0.08322); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 5.1 for reference only; EPSS 0.00189 (percentile 0.08301); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1777,7 +1777,7 @@
     "PYSEC-2026-3697"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00263 (percentile 0.18623); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00263 (percentile 0.18585); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1797,7 +1797,7 @@
     "PYSEC-2026-3699"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00332 (percentile 0.27778); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00332 (percentile 0.27757); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1817,7 +1817,7 @@
     "PYSEC-2026-4312"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32341); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32332); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1837,7 +1837,7 @@
     "PYSEC-2026-4312"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32341); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32332); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1857,7 +1857,7 @@
     "PYSEC-2026-4312"
    ],
    "risk_score": null,
-   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32341); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
+   "reason": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32332); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1877,7 +1877,7 @@
     "PYSEC-2026-4114"
    ],
    "risk_score": 0.3412,
-   "reason": "CVSS 6.8 (cna, v3.1); EPSS 0.00242 (percentile 0.15816); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.8 (cna, v3.1); EPSS 0.00242 (percentile 0.15791); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1897,7 +1897,7 @@
     "PYSEC-2026-1995"
    ],
    "risk_score": 0.3307,
-   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.68426); fix: upgrade to 1.26.19; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.6848); fix: upgrade to 1.26.19; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -1917,7 +1917,7 @@
     "PYSEC-2026-1995"
    ],
    "risk_score": 0.3307,
-   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.68426); fix: upgrade to 1.26.19; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.6848); fix: upgrade to 1.26.19; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1937,7 +1937,7 @@
     "PYSEC-2026-4341"
    ],
    "risk_score": 0.327,
-   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.00395 (percentile 0.35267); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.00395 (percentile 0.35259); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1957,7 +1957,7 @@
     "PYSEC-2026-2141"
    ],
    "risk_score": 0.3269,
-   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.0037 (percentile 0.32335); fix: upgrade to 46.0.5; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.0037 (percentile 0.32327); fix: upgrade to 46.0.5; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1977,7 +1977,7 @@
     "PYSEC-2026-4342"
    ],
    "risk_score": 0.3269,
-   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32719); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32712); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -1997,7 +1997,7 @@
     "PYSEC-2026-4338"
    ],
    "risk_score": 0.3269,
-   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32719); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32712); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2016,7 +2016,7 @@
     "GHSA-24rc-8hj2-v98c"
    ],
    "risk_score": 0.3268,
-   "reason": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31727); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2036,7 +2036,7 @@
     "PYSEC-2026-4340"
    ],
    "risk_score": 0.3268,
-   "reason": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31727); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2056,7 +2056,7 @@
     "PYSEC-2026-4337"
    ],
    "risk_score": 0.3268,
-   "reason": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31727); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2076,7 +2076,7 @@
     "PYSEC-2023-74"
    ],
    "risk_score": 0.3199,
-   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88032); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88057); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2096,7 +2096,7 @@
     "PYSEC-2023-74"
    ],
    "risk_score": 0.3199,
-   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88032); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88057); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2115,7 +2115,7 @@
     "GHSA-q45j-58j2-45rg"
    ],
    "risk_score": 0.3124,
-   "reason": "CVSS 6.2 (nvd, v3.1); EPSS 0.00479 (percentile 0.42642); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.2 (nvd, v3.1); EPSS 0.00479 (percentile 0.42644); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2135,7 +2135,7 @@
     "PYSEC-2026-2074"
    ],
    "risk_score": 0.3112,
-   "reason": "CVSS 6.2 (cna, v3.0); EPSS 0.00236 (percentile 0.1493); fix: upgrade to 3.19.1; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.2 (cna, v3.0); EPSS 0.00236 (percentile 0.14898); fix: upgrade to 3.19.1; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2155,7 +2155,7 @@
     "PYSEC-2026-1473"
    ],
    "risk_score": 0.3095,
-   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.00892 (percentile 0.61262); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.00892 (percentile 0.61324); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2175,7 +2175,7 @@
     "PYSEC-2026-1999"
    ],
    "risk_score": 0.3075,
-   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44317); fix: upgrade to 2.5.0; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44322); fix: upgrade to 2.5.0; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -2195,7 +2195,7 @@
     "PYSEC-2026-1999"
    ],
    "risk_score": 0.3075,
-   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44317); fix: upgrade to 2.5.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44322); fix: upgrade to 2.5.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2215,7 +2215,7 @@
     "PYSEC-2026-4113"
    ],
    "risk_score": 0.3062,
-   "reason": "CVSS 6.1 (cna, v3.1); EPSS 0.00234 (percentile 0.14719); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (cna, v3.1); EPSS 0.00234 (percentile 0.14688); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2234,7 +2234,7 @@
     "GHSA-8qcx-xf44-272x"
    ],
    "risk_score": 0.306,
-   "reason": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.10618); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.1059); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2253,7 +2253,7 @@
     "GHSA-8qcx-xf44-272x"
    ],
    "risk_score": 0.306,
-   "reason": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.10618); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.1059); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2273,7 +2273,7 @@
     "PYSEC-2026-56"
    ],
    "risk_score": 0.3059,
-   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.0019 (percentile 0.08521); fix: upgrade to 65.14.1; scope unknown, relationship direct; path app",
+   "reason": "CVSS 6.1 (nvd, v3.1); EPSS 0.0019 (percentile 0.08504); fix: upgrade to 65.14.1; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2293,7 +2293,7 @@
     "PYSEC-2026-1285"
    ],
    "risk_score": 0.2909,
-   "reason": "CVSS 5.5 (nvd, v3.1); EPSS 0.03187 (percentile 0.88816); fix: upgrade to 42.0.2; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.5 (nvd, v3.1); EPSS 0.03187 (percentile 0.88843); fix: upgrade to 42.0.2; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2313,7 +2313,7 @@
     "PYSEC-2026-1873"
    ],
    "risk_score": 0.2817,
-   "reason": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.2877); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.28746); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2333,7 +2333,7 @@
     "PYSEC-2026-1873"
    ],
    "risk_score": 0.2817,
-   "reason": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.2877); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.28746); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2353,7 +2353,7 @@
     "PYSEC-2026-2275"
    ],
    "risk_score": 0.2765,
-   "reason": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23932); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23898); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2373,7 +2373,7 @@
     "PYSEC-2026-2275"
    ],
    "risk_score": 0.2765,
-   "reason": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23932); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23898); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2393,7 +2393,7 @@
     "PYSEC-2026-3717"
    ],
    "risk_score": 0.2759,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.8343); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.83462); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2413,7 +2413,7 @@
     "PYSEC-2026-3717"
    ],
    "risk_score": 0.2759,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.8343); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.83462); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2433,7 +2433,7 @@
     "PYSEC-2026-1474"
    ],
    "risk_score": 0.2749,
-   "reason": "CVSS 5.4 (cna, v3.1); EPSS 0.00979 (percentile 0.64021); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.4 (cna, v3.1); EPSS 0.00979 (percentile 0.64077); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2453,7 +2453,7 @@
     "PYSEC-2025-111"
    ],
    "risk_score": 0.2709,
-   "reason": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.07019); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.06994); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2473,7 +2473,7 @@
     "PYSEC-2025-110"
    ],
    "risk_score": 0.2709,
-   "reason": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.07019); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.06994); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2493,7 +2493,7 @@
     "PYSEC-2026-1872"
    ],
    "risk_score": 0.2702,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65784); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65839); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2513,7 +2513,7 @@
     "PYSEC-2026-1872"
    ],
    "risk_score": 0.2702,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65784); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65839); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2533,7 +2533,7 @@
     "PYSEC-2026-2045"
    ],
    "risk_score": 0.2689,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.5758); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.57629); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2553,7 +2553,7 @@
     "PYSEC-2026-2045"
    ],
    "risk_score": 0.2689,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.5758); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.57629); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2573,7 +2573,7 @@
     "PYSEC-2026-2045"
    ],
    "risk_score": 0.2689,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.5758); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.57629); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2593,7 +2593,7 @@
     "PYSEC-2026-2320"
    ],
    "risk_score": 0.2681,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51285); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51316); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2613,7 +2613,7 @@
     "PYSEC-2026-2320"
    ],
    "risk_score": 0.2681,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51285); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51316); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2633,7 +2633,7 @@
     "PYSEC-2026-2320"
    ],
    "risk_score": 0.2681,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51285); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51316); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2653,7 +2653,7 @@
     "PYSEC-2026-2046"
    ],
    "risk_score": 0.2677,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47146); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47165); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2673,7 +2673,7 @@
     "PYSEC-2026-2046"
    ],
    "risk_score": 0.2677,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47146); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47165); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2693,7 +2693,7 @@
     "PYSEC-2026-2046"
    ],
    "risk_score": 0.2677,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47146); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47165); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2712,7 +2712,7 @@
     "GHSA-vx6w-vv9f-6gvg"
    ],
    "risk_score": 0.2675,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00502 (percentile 0.44245); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00502 (percentile 0.4425); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2732,7 +2732,7 @@
     "PYSEC-2026-2044"
    ],
    "risk_score": 0.2675,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44708); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44715); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2752,7 +2752,7 @@
     "PYSEC-2026-2044"
    ],
    "risk_score": 0.2675,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44708); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44715); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2772,7 +2772,7 @@
     "PYSEC-2026-2044"
    ],
    "risk_score": 0.2675,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44708); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44715); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2791,7 +2791,7 @@
     "GHSA-76g2-x83x-73r7"
    ],
    "risk_score": 0.2674,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42888); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2810,7 +2810,7 @@
     "GHSA-mxcg-2f2x-4q92"
    ],
    "risk_score": 0.2674,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42887); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2829,7 +2829,7 @@
     "GHSA-76g2-x83x-73r7"
    ],
    "risk_score": 0.2674,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42888); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2848,7 +2848,7 @@
     "GHSA-mxcg-2f2x-4q92"
    ],
    "risk_score": 0.2674,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42887); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2867,7 +2867,7 @@
     "GHSA-rfgq-q3w2-pmv2"
    ],
    "risk_score": 0.2673,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.0046 (percentile 0.41222); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.0046 (percentile 0.4123); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2886,7 +2886,7 @@
     "GHSA-7cqx-w4gp-37v7"
    ],
    "risk_score": 0.2672,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38754); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38752); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2905,7 +2905,7 @@
     "GHSA-7cqx-w4gp-37v7"
    ],
    "risk_score": 0.2672,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38754); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38752); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2925,7 +2925,7 @@
     "PYSEC-2026-215"
    ],
    "risk_score": 0.2672,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39674); fix: upgrade to 3.15; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39673); fix: upgrade to 3.15; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -2945,7 +2945,7 @@
     "PYSEC-2026-215"
    ],
    "risk_score": 0.2672,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39674); fix: upgrade to 3.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39673); fix: upgrade to 3.15; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2964,7 +2964,7 @@
     "GHSA-c37w-4pqp-2hm7"
    ],
    "risk_score": 0.2671,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37186); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37187); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -2983,7 +2983,7 @@
     "GHSA-c37w-4pqp-2hm7"
    ],
    "risk_score": 0.2671,
-   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37186); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37187); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3003,7 +3003,7 @@
     "PYSEC-2026-4336"
    ],
    "risk_score": 0.267,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.004 (percentile 0.3582); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.004 (percentile 0.35813); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3023,7 +3023,7 @@
     "PYSEC-2026-141"
    ],
    "risk_score": 0.267,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36105); fix: upgrade to 2.7.0; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36094); fix: upgrade to 2.7.0; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -3043,7 +3043,7 @@
     "PYSEC-2026-141"
    ],
    "risk_score": 0.267,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36105); fix: upgrade to 2.7.0; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36094); fix: upgrade to 2.7.0; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3062,7 +3062,7 @@
     "GHSA-3h9f-r86x-qvjx"
    ],
    "risk_score": 0.2668,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31304); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31291); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3081,7 +3081,7 @@
     "GHSA-923m-gv2p-w5qp"
    ],
    "risk_score": 0.2668,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.31966); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.3196); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3100,7 +3100,7 @@
     "GHSA-3h9f-r86x-qvjx"
    ],
    "risk_score": 0.2668,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31304); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31291); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3119,7 +3119,7 @@
     "GHSA-923m-gv2p-w5qp"
    ],
    "risk_score": 0.2668,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.31966); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.3196); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3138,7 +3138,7 @@
     "GHSA-8cjm-8mp7-r2xf"
    ],
    "risk_score": 0.2664,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20416); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20372); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3157,7 +3157,7 @@
     "GHSA-8cjm-8mp7-r2xf"
    ],
    "risk_score": 0.2664,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20416); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20372); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3177,7 +3177,7 @@
     "PYSEC-2026-35"
    ],
    "risk_score": 0.2661,
-   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00212 (percentile 0.11584); fix: upgrade to 46.0.6; scope unknown, relationship direct; path app",
+   "reason": "CVSS 5.3 (nvd, v3.1); EPSS 0.00212 (percentile 0.11554); fix: upgrade to 46.0.6; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3196,7 +3196,7 @@
     "GHSA-crhf-3pfg-w68w"
    ],
    "risk_score": 0.2417,
-   "reason": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28545); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28522); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3215,7 +3215,7 @@
     "GHSA-crhf-3pfg-w68w"
    ],
    "risk_score": 0.2417,
-   "reason": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28545); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28522); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3234,7 +3234,7 @@
     "GHSA-rr9w-vmjp-9cg9"
    ],
    "risk_score": 0.2362,
-   "reason": "CVSS 4.7 (cna, v3.1); EPSS 0.00235 (percentile 0.14775); fix: none listed; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.7 (cna, v3.1); EPSS 0.00235 (percentile 0.14743); fix: none listed; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3254,7 +3254,7 @@
     "PYSEC-2026-2151"
    ],
    "risk_score": 0.217,
-   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36351); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36342); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/broken_auth_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3274,7 +3274,7 @@
     "PYSEC-2026-2151"
    ],
    "risk_score": 0.217,
-   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36351); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36342); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/insec_des_lab/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3293,7 +3293,7 @@
     "GHSA-h7pc-vwp9-298g"
    ],
    "risk_score": 0.2162,
-   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16176); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16146); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3312,7 +3312,7 @@
     "GHSA-h7pc-vwp9-298g"
    ],
    "risk_score": 0.2162,
-   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16176); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16146); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3331,7 +3331,7 @@
     "GHSA-x869-hccf-fv7r"
    ],
    "risk_score": 0.2161,
-   "reason": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13826); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13799); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3350,7 +3350,7 @@
     "GHSA-x869-hccf-fv7r"
    ],
    "risk_score": 0.2161,
-   "reason": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13826); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13799); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3370,7 +3370,7 @@
     "PYSEC-2023-212"
    ],
    "risk_score": 0.213,
-   "reason": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.49686); fix: upgrade to 1.26.18; scope unknown, relationship transitive; path app",
+   "reason": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.4972); fix: upgrade to 1.26.18; scope unknown, relationship transitive; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "transitive",
@@ -3390,7 +3390,7 @@
     "PYSEC-2023-212"
    ],
    "risk_score": 0.213,
-   "reason": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.49686); fix: upgrade to 1.26.18; scope unknown, relationship direct; path app",
+   "reason": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.4972); fix: upgrade to 1.26.18; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3410,7 +3410,7 @@
     "PYSEC-2023-57"
    ],
    "risk_score": 0.1776,
-   "reason": "CVSS 3.5 (nvd, v3.1); EPSS 0.00521 (percentile 0.45535); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
+   "reason": "CVSS 3.5 (nvd, v3.1); EPSS 0.00521 (percentile 0.45562); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3429,7 +3429,7 @@
     "GHSA-rpcg-ffqj-qpjw"
    ],
    "risk_score": 0.1572,
-   "reason": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.3962); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "reason": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.39619); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "file": "dockerized_labs/sensitive_data_exposure/requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3448,7 +3448,7 @@
     "GHSA-rpcg-ffqj-qpjw"
    ],
    "risk_score": 0.1572,
-   "reason": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.3962); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "reason": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.39619); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "file": "requirements.txt",
    "dependency_scope": "unknown",
    "relationship": "direct",
@@ -3615,7 +3615,7 @@
     "prob": 0.9991,
     "context_found": true,
     "secret_length": 64,
-    "position": 3
+    "position": 2
    },
    "sarif_level": "error"
   },
@@ -3633,7 +3633,7 @@
     "prob": 0.9991,
     "context_found": true,
     "secret_length": 137,
-    "position": 2
+    "position": 3
    },
    "sarif_level": "error"
   },
@@ -3645,7 +3645,7 @@
    "category": "high",
    "score_kind": "risk_r",
    "score": 0.4986,
-   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.01711 (percentile 0.78732); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.01711 (percentile 0.78778); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "BLOCK",
    "properties": {
     "package": "pillow",
@@ -3678,7 +3678,7 @@
    "category": "high",
    "score_kind": "risk_r",
    "score": 0.4965,
-   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.01303 (percentile 0.7216); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.01303 (percentile 0.72216); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "BLOCK",
    "properties": {
     "package": "pillow",
@@ -3710,7 +3710,7 @@
    "category": "high",
    "score_kind": "risk_r",
    "score": 0.4951,
-   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.01019 (percentile 0.65202); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.01019 (percentile 0.65257); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "BLOCK",
    "properties": {
     "package": "pillow",
@@ -3742,7 +3742,7 @@
    "category": "high",
    "score_kind": "risk_r",
    "score": 0.4935,
-   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.00696 (percentile 0.54627); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 9.8 (nvd, v3.1); EPSS 0.00696 (percentile 0.54675); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "BLOCK",
    "properties": {
     "package": "pillow",
@@ -3775,7 +3775,7 @@
    "category": "high",
    "score_kind": "risk_r",
    "score": 0.4935,
-   "message": "CVSS 9.8 (cna, v3.1); EPSS 0.00697 (percentile 0.54671); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 9.8 (cna, v3.1); EPSS 0.00697 (percentile 0.54719); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "BLOCK",
    "properties": {
     "package": "pillow",
@@ -3808,7 +3808,7 @@
    "category": "high",
    "score_kind": "risk_r",
    "score": 0.4582,
-   "message": "CVSS 9.1 (nvd, v3.1); EPSS 0.00638 (percentile 0.52013); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 9.1 (nvd, v3.1); EPSS 0.00638 (percentile 0.52048); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "BLOCK",
    "properties": {
     "package": "pillow",
@@ -3841,7 +3841,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4459,
-   "message": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69603); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69659); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "django",
@@ -3874,7 +3874,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4459,
-   "message": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69603); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.8 (cna, v3.1); EPSS 0.01186 (percentile 0.69659); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "django",
@@ -3907,7 +3907,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4425,
-   "message": "CVSS 8.8 (nvd, v3.1); EPSS 0.00508 (percentile 0.44607); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.8 (nvd, v3.1); EPSS 0.00508 (percentile 0.44613); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "jinja2",
@@ -3940,7 +3940,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4425,
-   "message": "CVSS 8.8 (nvd, v3.1); EPSS 0.00492 (percentile 0.43547); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.8 (nvd, v3.1); EPSS 0.00492 (percentile 0.43555); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -3972,7 +3972,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4415,
-   "message": "CVSS 8.8 (nvd, v3.1); EPSS 0.00307 (percentile 0.24628); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.8 (nvd, v3.1); EPSS 0.00307 (percentile 0.24592); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "jinja2",
@@ -4005,7 +4005,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.413,
-   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.006 (percentile 0.50076); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.006 (percentile 0.50109); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -4038,7 +4038,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.413,
-   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.00603 (percentile 0.50187); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.00603 (percentile 0.50221); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -4070,7 +4070,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4126,
-   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.00518 (percentile 0.45337); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.00518 (percentile 0.45364); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -4102,7 +4102,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4118,
-   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73363); fix: upgrade to 1.26.17; scope unknown, relationship transitive; path app",
+   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73418); fix: upgrade to 1.26.17; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4135,7 +4135,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4118,
-   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73363); fix: upgrade to 1.26.17; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.0136 (percentile 0.73418); fix: upgrade to 1.26.17; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4168,7 +4168,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4108,
-   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.00167 (percentile 0.05739); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.2 (nvd, v3.1); EPSS 0.00167 (percentile 0.05706); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pyjwt",
@@ -4234,7 +4234,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4062,
-   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16103); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
+   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16075); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4267,7 +4267,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.4062,
-   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16103); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 8.1 (nvd, v3.1); EPSS 0.00245 (percentile 0.16075); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4300,7 +4300,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3926,
-   "message": "CVSS 7.8 (adp, v3.1); EPSS 0.00522 (percentile 0.45573); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.8 (adp, v3.1); EPSS 0.00522 (percentile 0.456); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "jinja2",
@@ -4333,7 +4333,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.392,
-   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89516); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89539); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4366,7 +4366,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.392,
-   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89516); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89539); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4399,7 +4399,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.392,
-   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89516); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03397 (percentile 0.89539); fix: upgrade to 3.0.3; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4432,7 +4432,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3912,
-   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03237 (percentile 0.89005); fix: upgrade to 0.5.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.03237 (percentile 0.89031); fix: upgrade to 0.5.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -4465,7 +4465,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3907,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88617); fix: upgrade to 2.6.3; scope unknown, relationship transitive; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88643); fix: upgrade to 2.6.3; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4498,7 +4498,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3907,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88617); fix: upgrade to 2.6.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.03131 (percentile 0.88643); fix: upgrade to 2.6.3; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4531,7 +4531,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3825,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01491 (percentile 0.75622); fix: upgrade to 42.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01491 (percentile 0.75674); fix: upgrade to 42.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "cryptography",
@@ -4564,7 +4564,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3824,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01488 (percentile 0.75565); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01488 (percentile 0.75618); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4597,7 +4597,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3819,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01386 (percentile 0.73839); fix: upgrade to 3.7; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01386 (percentile 0.73892); fix: upgrade to 3.7; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "idna",
@@ -4630,7 +4630,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3814,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71872); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71922); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4663,7 +4663,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3814,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71872); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01288 (percentile 0.71922); fix: upgrade to 2.3.8; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4696,7 +4696,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3809,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01183 (percentile 0.69517); fix: upgrade to 41.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01183 (percentile 0.69574); fix: upgrade to 41.0.6; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "cryptography",
@@ -4729,7 +4729,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3805,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67332); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67389); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4762,7 +4762,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3805,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67332); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67389); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4795,7 +4795,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3805,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67332); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01095 (percentile 0.67389); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -4828,7 +4828,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3802,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01049 (percentile 0.66038); fix: upgrade to 2024.7.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.01049 (percentile 0.66094); fix: upgrade to 2024.7.4; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "certifi",
@@ -4861,7 +4861,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3799,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0098 (percentile 0.64069); fix: upgrade to 0.4.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0098 (percentile 0.64124); fix: upgrade to 0.4.4; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -4894,7 +4894,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3792,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00831 (percentile 0.59384); fix: upgrade to 42.0.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00831 (percentile 0.59441); fix: upgrade to 42.0.4; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "cryptography",
@@ -4927,7 +4927,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3787,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55974); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4960,7 +4960,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3787,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55975); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -4993,7 +4993,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3787,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55974); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -5026,7 +5026,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3787,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.55975); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00731 (percentile 0.56019); fix: upgrade to 2.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -5059,7 +5059,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3785,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00694 (percentile 0.54571); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00694 (percentile 0.54617); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5092,7 +5092,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3782,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00649 (percentile 0.52588); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00649 (percentile 0.52626); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5124,7 +5124,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00593 (percentile 0.49684); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00593 (percentile 0.49717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5156,7 +5156,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49764); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49797); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5188,7 +5188,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49765); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49797); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5221,7 +5221,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00592 (percentile 0.49654); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00592 (percentile 0.49686); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5253,7 +5253,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49765); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49798); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5285,7 +5285,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49765); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00594 (percentile 0.49797); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5317,7 +5317,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.378,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00604 (percentile 0.50272); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00604 (percentile 0.50304); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5349,7 +5349,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3779,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00581 (percentile 0.49067); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00581 (percentile 0.49097); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5381,7 +5381,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3779,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.486); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.48627); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5413,7 +5413,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3779,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.486); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00573 (percentile 0.48627); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5445,7 +5445,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3777,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46195); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46219); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5478,7 +5478,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3777,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46194); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46219); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5511,7 +5511,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3777,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00549 (percentile 0.47254); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00549 (percentile 0.47274); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5543,7 +5543,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3777,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46195); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00532 (percentile 0.46218); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5576,7 +5576,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3776,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0053 (percentile 0.461); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0053 (percentile 0.46125); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5609,7 +5609,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3775,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00503 (percentile 0.44321); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00503 (percentile 0.44326); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5641,7 +5641,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3772,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39577); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39576); fix: upgrade to 2.8.0; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -5674,7 +5674,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3772,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39577); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.0044 (percentile 0.39576); fix: upgrade to 2.8.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "urllib3",
@@ -5707,7 +5707,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3768,
-   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00354 (percentile 0.30439); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (nvd, v3.1); EPSS 0.00354 (percentile 0.30419); fix: upgrade to 2.15.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pyjwt",
@@ -5740,7 +5740,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3767,
-   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.00337 (percentile 0.28329); fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.5 (cna, v3.1); EPSS 0.00337 (percentile 0.28306); fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -5773,7 +5773,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.366,
-   "message": "CVSS 7.3 (cna, v3.1); EPSS 0.00198 (percentile 0.09395); fix: upgrade to 0.6.1; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.3 (cna, v3.1); EPSS 0.00198 (percentile 0.09374); fix: upgrade to 0.6.1; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -5805,7 +5805,7 @@
    "category": "medium",
    "score_kind": "risk_r",
    "score": 0.3574,
-   "message": "CVSS 7.1 (nvd, v3.1); EPSS 0.00475 (percentile 0.42304); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 7.1 (nvd, v3.1); EPSS 0.00475 (percentile 0.42308); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -5838,7 +5838,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32341); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32332); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -5869,7 +5869,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32341); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32332); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -5900,7 +5900,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41144); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship transitive; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41151); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship transitive; path app",
    "decision": "WARN",
    "properties": {
     "package": "certifi",
@@ -5931,7 +5931,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32341); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.3 for reference only; EPSS 0.0037 (percentile 0.32332); GHSA: MODERATE, not used for the decision; fix: upgrade to 3.1.9; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "werkzeug",
@@ -5962,7 +5962,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00369 (percentile 0.32171); GHSA: HIGH, not used for the decision; fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00369 (percentile 0.32163); GHSA: HIGH, not used for the decision; fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "oauthlib",
@@ -5992,7 +5992,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00489 (percentile 0.43324); GHSA: MODERATE, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00489 (percentile 0.43337); GHSA: MODERATE, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -6022,7 +6022,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00477 (percentile 0.42502); GHSA: HIGH, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.4 for reference only; EPSS 0.00477 (percentile 0.42506); GHSA: HIGH, not used for the decision; fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "pillow",
@@ -6052,7 +6052,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41144); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 9.1 for reference only; EPSS 0.00459 (percentile 0.41151); GHSA: CRITICAL, not used for the decision; fix: upgrade to 2026.10.18; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "certifi",
@@ -6083,7 +6083,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00332 (percentile 0.27778); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00332 (percentile 0.27757); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -6114,7 +6114,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.2 for reference only; EPSS 0.00174 (percentile 0.06557); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 6.2 for reference only; EPSS 0.00174 (percentile 0.06524); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -6145,7 +6145,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.9 for reference only; EPSS 0.00244 (percentile 0.15984); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 6.9 for reference only; EPSS 0.00244 (percentile 0.15958); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "cryptography",
@@ -6175,7 +6175,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00262 (percentile 0.18448); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Awaiting Analysis); CVSS v4.0 8.7 for reference only; EPSS 0.00262 (percentile 0.18412); fix: upgrade to 49.0.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "cryptography",
@@ -6205,7 +6205,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00263 (percentile 0.18623); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 8.7 for reference only; EPSS 0.00263 (percentile 0.18585); GHSA: HIGH, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -6236,7 +6236,7 @@
    "category": "unknown",
    "score_kind": "risk_r",
    "score": null,
-   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 5.1 for reference only; EPSS 0.00189 (percentile 0.08322); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
+   "message": "no CVSS v3.x score (NVD status: Deferred); CVSS v4.0 5.1 for reference only; EPSS 0.00189 (percentile 0.08301); GHSA: MODERATE, not used for the decision; fix: upgrade to 0.6.0; scope unknown, relationship direct; path app",
    "decision": "WARN",
    "properties": {
     "package": "sqlparse",
@@ -6456,7 +6456,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3412,
-   "message": "CVSS 6.8 (cna, v3.1); EPSS 0.00242 (percentile 0.15816); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.8 (cna, v3.1); EPSS 0.00242 (percentile 0.15791); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "oauthlib",
@@ -6489,7 +6489,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3307,
-   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.68426); fix: upgrade to 1.26.19; scope unknown, relationship transitive; path app",
+   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.6848); fix: upgrade to 1.26.19; scope unknown, relationship transitive; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -6522,7 +6522,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3307,
-   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.68426); fix: upgrade to 1.26.19; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.01141 (percentile 0.6848); fix: upgrade to 1.26.19; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -6555,7 +6555,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.327,
-   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.00395 (percentile 0.35267); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.00395 (percentile 0.35259); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6588,7 +6588,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3269,
-   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.0037 (percentile 0.32335); fix: upgrade to 46.0.5; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.0037 (percentile 0.32327); fix: upgrade to 46.0.5; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "cryptography",
@@ -6621,7 +6621,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3269,
-   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32719); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32712); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6654,7 +6654,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3269,
-   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32719); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (nvd, v3.1); EPSS 0.00373 (percentile 0.32712); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6687,7 +6687,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3268,
-   "message": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31727); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6720,7 +6720,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3268,
-   "message": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31727); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6752,7 +6752,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3268,
-   "message": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31727); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.5 (cna, v3.1); EPSS 0.00364 (percentile 0.31717); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6785,7 +6785,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3199,
-   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88032); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88057); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -6818,7 +6818,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3199,
-   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88032); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.02974 (percentile 0.88057); fix: upgrade to 2.31.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -6851,7 +6851,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3124,
-   "message": "CVSS 6.2 (nvd, v3.1); EPSS 0.00479 (percentile 0.42642); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.2 (nvd, v3.1); EPSS 0.00479 (percentile 0.42644); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -6883,7 +6883,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3112,
-   "message": "CVSS 6.2 (cna, v3.0); EPSS 0.00236 (percentile 0.1493); fix: upgrade to 3.19.1; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.2 (cna, v3.0); EPSS 0.00236 (percentile 0.14898); fix: upgrade to 3.19.1; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "zipp",
@@ -6916,7 +6916,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3095,
-   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.00892 (percentile 0.61262); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.00892 (percentile 0.61324); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "jinja2",
@@ -6949,7 +6949,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3075,
-   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44317); fix: upgrade to 2.5.0; scope unknown, relationship transitive; path app",
+   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44322); fix: upgrade to 2.5.0; scope unknown, relationship transitive; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -6982,7 +6982,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3075,
-   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44317); fix: upgrade to 2.5.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.00503 (percentile 0.44322); fix: upgrade to 2.5.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -7015,7 +7015,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3062,
-   "message": "CVSS 6.1 (cna, v3.1); EPSS 0.00234 (percentile 0.14719); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (cna, v3.1); EPSS 0.00234 (percentile 0.14688); fix: upgrade to 4.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "oauthlib",
@@ -7048,7 +7048,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.306,
-   "message": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.10618); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.1059); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -7080,7 +7080,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.306,
-   "message": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.10618); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (cna, v3.1); EPSS 0.00206 (percentile 0.1059); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -7112,7 +7112,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.3059,
-   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.0019 (percentile 0.08521); fix: upgrade to 65.14.1; scope unknown, relationship direct; path app",
+   "message": "CVSS 6.1 (nvd, v3.1); EPSS 0.0019 (percentile 0.08504); fix: upgrade to 65.14.1; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django-allauth",
@@ -7145,7 +7145,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2909,
-   "message": "CVSS 5.5 (nvd, v3.1); EPSS 0.03187 (percentile 0.88816); fix: upgrade to 42.0.2; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.5 (nvd, v3.1); EPSS 0.03187 (percentile 0.88843); fix: upgrade to 42.0.2; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "cryptography",
@@ -7178,7 +7178,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2817,
-   "message": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.2877); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.28746); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -7211,7 +7211,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2817,
-   "message": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.2877); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.6 (cna, v3.1); EPSS 0.0034 (percentile 0.28746); fix: upgrade to 2.32.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -7244,7 +7244,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2765,
-   "message": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23932); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23898); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -7277,7 +7277,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2765,
-   "message": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23932); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.5 (nvd, v3.1); EPSS 0.00301 (percentile 0.23898); fix: upgrade to 2.33.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -7310,7 +7310,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2759,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.8343); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.83462); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -7343,7 +7343,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2759,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.8343); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0218 (percentile 0.83462); fix: upgrade to 5.2.17; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -7376,7 +7376,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2749,
-   "message": "CVSS 5.4 (cna, v3.1); EPSS 0.00979 (percentile 0.64021); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.4 (cna, v3.1); EPSS 0.00979 (percentile 0.64077); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "jinja2",
@@ -7409,7 +7409,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2709,
-   "message": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.07019); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.06994); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django-allauth",
@@ -7442,7 +7442,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2709,
-   "message": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.07019); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.4 (adp, v3.1); EPSS 0.00177 (percentile 0.06994); fix: upgrade to 65.13.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django-allauth",
@@ -7475,7 +7475,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2702,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65784); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65839); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -7508,7 +7508,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2702,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65784); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.0104 (percentile 0.65839); fix: upgrade to 2.32.4; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "requests",
@@ -7541,7 +7541,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2689,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.5758); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.57629); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7574,7 +7574,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2689,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.5758); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.57629); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7607,7 +7607,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2689,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.5758); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00776 (percentile 0.57629); fix: upgrade to 3.0.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7640,7 +7640,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2681,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51285); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51316); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7673,7 +7673,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2681,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51285); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51316); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7706,7 +7706,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2681,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51285); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00623 (percentile 0.51316); fix: upgrade to 3.1.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7739,7 +7739,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2677,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47146); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47165); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7772,7 +7772,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2677,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47146); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47165); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7805,7 +7805,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2677,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47146); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00547 (percentile 0.47165); fix: upgrade to 3.1.4; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7838,7 +7838,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2675,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44708); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44715); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7871,7 +7871,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2675,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44708); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44715); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7904,7 +7904,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2675,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00502 (percentile 0.44245); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00502 (percentile 0.4425); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -7936,7 +7936,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2675,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44708); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00509 (percentile 0.44715); fix: upgrade to 3.1.5; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -7969,7 +7969,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2674,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42887); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8001,7 +8001,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2674,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42888); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8033,7 +8033,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2674,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42887); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8065,7 +8065,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2674,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42888); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00483 (percentile 0.42897); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8097,7 +8097,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2673,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.0046 (percentile 0.41222); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.0046 (percentile 0.4123); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -8129,7 +8129,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2672,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39674); fix: upgrade to 3.15; scope unknown, relationship transitive; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39673); fix: upgrade to 3.15; scope unknown, relationship transitive; path app",
    "decision": "PASS",
    "properties": {
     "package": "idna",
@@ -8162,7 +8162,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2672,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38754); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38752); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8194,7 +8194,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2672,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39674); fix: upgrade to 3.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00441 (percentile 0.39673); fix: upgrade to 3.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "idna",
@@ -8227,7 +8227,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2672,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38754); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00431 (percentile 0.38752); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8259,7 +8259,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2671,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37186); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37187); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8291,7 +8291,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2671,
-   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37186); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (cna, v3.1); EPSS 0.00414 (percentile 0.37187); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8323,7 +8323,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.267,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36105); fix: upgrade to 2.7.0; scope unknown, relationship transitive; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36094); fix: upgrade to 2.7.0; scope unknown, relationship transitive; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -8356,7 +8356,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.267,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.004 (percentile 0.3582); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.004 (percentile 0.35813); fix: upgrade to 13.0.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -8389,7 +8389,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.267,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36105); fix: upgrade to 2.7.0; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00403 (percentile 0.36094); fix: upgrade to 2.7.0; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -8422,7 +8422,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2668,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.31966); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.3196); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8454,7 +8454,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2668,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31304); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31291); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8486,7 +8486,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2668,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.31966); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00367 (percentile 0.3196); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8518,7 +8518,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2668,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31304); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00361 (percentile 0.31291); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8550,7 +8550,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2664,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20416); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20372); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8582,7 +8582,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2664,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20416); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00274 (percentile 0.20372); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8614,7 +8614,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2661,
-   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00212 (percentile 0.11584); fix: upgrade to 46.0.6; scope unknown, relationship direct; path app",
+   "message": "CVSS 5.3 (nvd, v3.1); EPSS 0.00212 (percentile 0.11554); fix: upgrade to 46.0.6; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "cryptography",
@@ -8647,7 +8647,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2417,
-   "message": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28545); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28522); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8679,7 +8679,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2417,
-   "message": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28545); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.8 (cna, v3.1); EPSS 0.00338 (percentile 0.28522); fix: upgrade to 5.2.16; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8711,7 +8711,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2362,
-   "message": "CVSS 4.7 (cna, v3.1); EPSS 0.00235 (percentile 0.14775); fix: none listed; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.7 (cna, v3.1); EPSS 0.00235 (percentile 0.14743); fix: none listed; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "pillow",
@@ -8743,7 +8743,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.217,
-   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36351); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36342); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "flask",
@@ -8776,7 +8776,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.217,
-   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36351); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00405 (percentile 0.36342); fix: upgrade to 3.1.3; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "flask",
@@ -8809,7 +8809,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2162,
-   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16176); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16146); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8841,7 +8841,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2162,
-   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16176); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.3 (nvd, v3.1); EPSS 0.00245 (percentile 0.16146); fix: upgrade to 5.2.15; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8873,7 +8873,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2161,
-   "message": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13826); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13799); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8905,7 +8905,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.2161,
-   "message": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13826); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.3 (cna, v3.1); EPSS 0.00228 (percentile 0.13799); fix: upgrade to 5.2.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -8937,7 +8937,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.213,
-   "message": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.49686); fix: upgrade to 1.26.18; scope unknown, relationship transitive; path app",
+   "message": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.4972); fix: upgrade to 1.26.18; scope unknown, relationship transitive; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -8970,7 +8970,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.213,
-   "message": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.49686); fix: upgrade to 1.26.18; scope unknown, relationship direct; path app",
+   "message": "CVSS 4.2 (nvd, v3.1); EPSS 0.00593 (percentile 0.4972); fix: upgrade to 1.26.18; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "urllib3",
@@ -9003,7 +9003,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.1776,
-   "message": "CVSS 3.5 (nvd, v3.1); EPSS 0.00521 (percentile 0.45535); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
+   "message": "CVSS 3.5 (nvd, v3.1); EPSS 0.00521 (percentile 0.45562); fix: upgrade to 2.2.3; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "werkzeug",
@@ -9036,7 +9036,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.1572,
-   "message": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.3962); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "message": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.39619); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -9068,7 +9068,7 @@
    "category": "low",
    "score_kind": "risk_r",
    "score": 0.1572,
-   "message": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.3962); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
+   "message": "CVSS 3.1 (cna, v3.1); EPSS 0.00441 (percentile 0.39619); fix: upgrade to 5.2.19; scope unknown, relationship direct; path app",
    "decision": "PASS",
    "properties": {
     "package": "django",
@@ -9095,20 +9095,22 @@
  ],
  "run": {
   "repository": "thanhhuyenn24/pygoat",
-  "run_id": "52097905063",
+  "run_id": "52682322357",
   "run_attempt": "1",
   "cache_mode": "warm",
   "fault": "none",
   "times": {
-   "kev": 0.1,
-   "adapter": 0.04,
-   "osv_scanner": 173.77
+   "nvd": 96.03,
+   "epss": 0.21,
+   "kev": 0.05,
+   "adapter": 0.07,
+   "osv_scanner": 6.72
   },
   "requests": {
-   "nvd": 0,
-   "epss": 0,
+   "nvd": 116,
+   "epss": 1,
    "kev": 1
   },
-  "job_seconds": 197.3
+  "job_seconds": 118.4
  }
 }
