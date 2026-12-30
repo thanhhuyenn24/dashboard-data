@@ -1,0 +1,14 @@
+{
+ "run_time": "2026-12-30T04:55:50+00:00",
+ "run_id": "52682322357",
+ "decision": "BLOCK",
+ "context": "internet-facing",
+ "variant": null,
+ "counts": {
+  "PASS": 81,
+  "WARN": 82,
+  "BLOCK": 16
+ },
+ "app_commit": "5f0cc7c573e47017c379909b62c9fb910f4a71e5",
+ "event": "branch"
+}
